@@ -1,0 +1,821 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Revenue,Region,City,Customer_Type,Payment_Method
+ORD00269,2024-01-02,Dairy Pack,Grocery,2,120,240,East,Guwahati,Returning,UPI
+ORD00506,2024-01-03,Dress,Clothing,2,1800,3600,North,Ludhiana,New,UPI
+ORD00256,2024-01-04,Rice,Grocery,2,140,280,East,Patna,Returning,UPI
+ORD00514,2024-01-04,T-Shirt,Clothing,5,550,2750,East,Patna,Returning,UPI
+ORD00554,2024-01-04,Dress,Clothing,3,1800,5400,East,Guwahati,New,Cash
+ORD00691,2024-01-04,Jacket,Clothing,2,2200,4400,South,Chennai,New,UPI
+ORD00126,2024-01-05,Sunglasses,Accessories,2,950,1900,East,Kolkata,Returning,UPI
+ORD00379,2024-01-05,Smartwatch,Electronics,3,9500,28500,South,Chennai,New,Card
+ORD00472,2024-01-05,Desk Organizer,Stationery,1,750,750,East,Guwahati,Returning,Cash
+ORD00522,2024-01-06,Wallet,Accessories,3,650,1950,East,Bhubaneswar,Returning,Online
+ORD00478,2024-01-07,Notebook,Stationery,7,150,1050,West,Surat,New,Cash
+ORD00742,2024-01-07,Cooking Oil,Grocery,4,160,640,South,Cochin,New,UPI
+ORD00196,2024-01-09,Sweater,Clothing,3,1300,3900,North,Delhi,Returning,Online
+ORD00271,2024-01-09,Spices,Grocery,5,95,475,East,Kolkata,New,UPI
+ORD00285,2024-01-09,Cooking Oil,Grocery,2,160,320,South,Chennai,Returning,Card
+ORD00655,2024-01-10,Tablet,Electronics,1,18000,18000,North,Ludhiana,New,Card
+ORD00616,2024-01-11,Dairy Pack,Grocery,2,120,240,South,Hyderabad,Returning,Card
+ORD00324,2024-01-12,Sweater,Clothing,1,1300,1300,North,Ludhiana,New,Cash
+ORD00390,2024-01-12,Desk Organizer,Stationery,1,750,750,South,Chennai,Returning,Card
+ORD00634,2024-01-12,Sunglasses,Accessories,2,950,1900,South,Chennai,New,Card
+ORD00703,2024-01-12,T-Shirt,Clothing,3,550,1650,North,Delhi,Returning,UPI
+ORD00045,2024-01-13,Wallet,Accessories,4,650,2600,South,Bangalore,Returning,UPI
+ORD00049,2024-01-15,Desk Organizer,Stationery,3,750,2250,North,Ludhiana,Returning,Card
+ORD00189,2024-01-15,Jacket,Clothing,1,2200,2200,North,Jaipur,New,Cash
+ORD00400,2024-01-15,Tablet,Electronics,3,18000,54000,South,Hyderabad,Returning,UPI
+ORD00436,2024-01-15,Bluetooth Speaker,Electronics,5,2100,10500,South,Cochin,New,Online
+ORD00595,2024-01-15,Laptop,Electronics,1,55000,55000,West,Ahmedabad,New,Cash
+ORD00661,2024-01-16,Dairy Pack,Grocery,2,120,240,South,Chennai,New,UPI
+ORD00137,2024-01-17,Backpack,Accessories,2,1200,2400,South,Cochin,Returning,Online
+ORD00792,2024-01-17,Rice,Grocery,5,140,700,West,Mumbai,New,UPI
+ORD00206,2024-01-18,Jeans,Clothing,2,1500,3000,West,Mumbai,New,UPI
+ORD00609,2024-01-18,Bluetooth Speaker,Electronics,2,2100,4200,North,Jaipur,New,Online
+ORD00730,2024-01-18,Wallet,Accessories,3,650,1950,North,Ludhiana,New,UPI
+ORD00200,2024-01-19,Cap,Accessories,3,380,1140,East,Guwahati,Returning,UPI
+ORD00683,2024-01-19,Dress,Clothing,2,1800,3600,East,Patna,Returning,UPI
+ORD00431,2024-01-20,Headphones,Electronics,4,3200,12800,West,Surat,New,UPI
+ORD00280,2024-01-21,Jeans,Clothing,3,1500,4500,North,Delhi,New,UPI
+ORD00471,2024-01-21,Tea,Grocery,2,210,420,South,Hyderabad,Returning,Cash
+ORD00511,2024-01-21,Headphones,Electronics,2,3200,6400,North,Chandigarh,New,UPI
+ORD00538,2024-01-21,Jacket,Clothing,1,2200,2200,South,Cochin,Returning,UPI
+ORD00199,2024-01-22,Notebook,Stationery,5,150,750,South,Cochin,New,Card
+ORD00762,2024-01-22,Highlighters,Stationery,6,90,540,East,Kolkata,New,Cash
+ORD00040,2024-01-23,Jacket,Clothing,2,2200,4400,East,Kolkata,New,Card
+ORD00777,2024-01-23,Cooking Oil,Grocery,4,160,640,East,Bhubaneswar,New,UPI
+ORD00058,2024-01-24,Spices,Grocery,1,95,95,North,Ludhiana,New,Cash
+ORD00120,2024-01-24,T-Shirt,Clothing,1,550,550,North,Delhi,New,UPI
+ORD00764,2024-01-24,Backpack,Accessories,3,1200,3600,South,Bangalore,Returning,Cash
+ORD00768,2024-01-24,Stapler,Stationery,2,450,900,North,Jaipur,New,Online
+ORD00481,2024-01-26,Notebook,Stationery,6,150,900,West,Surat,New,Card
+ORD00153,2024-01-27,Cap,Accessories,4,380,1520,North,Ludhiana,Returning,Card
+ORD00176,2024-01-27,Tea,Grocery,5,210,1050,South,Cochin,New,Card
+ORD00025,2024-01-28,Smartwatch,Electronics,3,9500,28500,North,Ludhiana,New,UPI
+ORD00092,2024-01-28,Smartphone,Electronics,3,24500,73500,West,Surat,Returning,UPI
+ORD00498,2024-01-28,Belt,Accessories,2,480,960,East,Kolkata,Returning,Cash
+ORD00577,2024-01-28,Stapler,Stationery,2,450,900,East,Bhubaneswar,New,UPI
+ORD00740,2024-01-28,Smartwatch,Electronics,2,9500,19000,West,Pune,New,UPI
+ORD00776,2024-01-28,Laptop,Electronics,1,55000,55000,North,Chandigarh,Returning,Cash
+ORD00545,2024-01-29,Laptop,Electronics,1,55000,55000,North,Jaipur,New,UPI
+ORD00638,2024-01-29,Sunglasses,Accessories,1,950,950,North,Delhi,Returning,UPI
+ORD00694,2024-01-29,Smartwatch,Electronics,3,9500,28500,West,Ahmedabad,Returning,UPI
+ORD00793,2024-01-29,Desk Organizer,Stationery,3,750,2250,East,Patna,Returning,Cash
+ORD00813,2024-01-29,Highlighters,Stationery,5,90,450,North,Jaipur,Returning,UPI
+ORD00367,2024-01-30,Notebook,Stationery,5,150,750,East,Bhubaneswar,Returning,UPI
+ORD00397,2024-01-30,Tea,Grocery,3,210,630,East,Patna,New,UPI
+ORD00747,2024-01-30,Tea,Grocery,1,210,210,East,Bhubaneswar,New,Cash
+ORD00656,2024-02-01,Jacket,Clothing,2,2200,4400,East,Bhubaneswar,New,Online
+ORD00144,2024-02-02,Tea,Grocery,1,210,210,East,Kolkata,New,Card
+ORD00147,2024-02-03,Sweater,Clothing,2,1300,2600,North,Delhi,Returning,Card
+ORD00695,2024-02-03,Jacket,Clothing,2,2200,4400,East,Kolkata,New,UPI
+ORD00151,2024-02-04,Desk Organizer,Stationery,4,750,3000,East,Bhubaneswar,Returning,UPI
+ORD00195,2024-02-04,Cooking Oil,Grocery,3,160,480,East,Patna,Returning,Cash
+ORD00289,2024-02-04,T-Shirt,Clothing,2,550,1100,North,Delhi,Returning,Card
+ORD00073,2024-02-05,Dress,Clothing,3,1800,5400,North,Delhi,Returning,Card
+ORD00098,2024-02-06,Dairy Pack,Grocery,2,120,240,South,Bangalore,Returning,Online
+ORD00624,2024-02-06,Dress,Clothing,3,1800,5400,West,Ahmedabad,New,Card
+ORD00035,2024-02-07,Backpack,Accessories,1,1200,1200,East,Kolkata,Returning,Online
+ORD00215,2024-02-07,Smartwatch,Electronics,3,9500,28500,North,Chandigarh,Returning,UPI
+ORD00363,2024-02-07,Dairy Pack,Grocery,4,120,480,East,Guwahati,New,UPI
+ORD00404,2024-02-07,Tablet,Electronics,2,18000,36000,North,Jaipur,Returning,UPI
+ORD00414,2024-02-07,Smartphone,Electronics,1,24500,24500,West,Ahmedabad,New,Card
+ORD00205,2024-02-08,T-Shirt,Clothing,1,550,550,West,Ahmedabad,Returning,Card
+ORD00382,2024-02-08,Notebook,Stationery,8,150,1200,East,Kolkata,Returning,UPI
+ORD00167,2024-02-09,Sweater,Clothing,2,1300,2600,West,Ahmedabad,Returning,Card
+ORD00799,2024-02-09,Smartwatch,Electronics,2,9500,19000,North,Delhi,New,Online
+ORD00454,2024-02-11,Dairy Pack,Grocery,2,120,240,South,Cochin,New,Online
+ORD00607,2024-02-11,Highlighters,Stationery,3,90,270,East,Bhubaneswar,Returning,UPI
+ORD00553,2024-02-12,Dress,Clothing,1,1800,1800,East,Kolkata,New,Card
+ORD00516,2024-02-14,Backpack,Accessories,1,1200,1200,West,Pune,New,UPI
+ORD00564,2024-02-14,T-Shirt,Clothing,2,550,1100,South,Hyderabad,New,Cash
+ORD00817,2024-02-15,Dairy Pack,Grocery,4,120,480,South,Hyderabad,New,Online
+ORD00139,2024-02-16,Tea,Grocery,4,210,840,East,Patna,Returning,Online
+ORD00157,2024-02-16,Spices,Grocery,1,95,95,East,Guwahati,New,UPI
+ORD00719,2024-02-16,Cap,Accessories,1,380,380,North,Chandigarh,New,UPI
+ORD00219,2024-02-17,Bluetooth Speaker,Electronics,5,2100,10500,North,Ludhiana,New,Card
+ORD00306,2024-02-17,Smartwatch,Electronics,3,9500,28500,North,Chandigarh,New,Cash
+ORD00346,2024-02-17,Jacket,Clothing,1,2200,2200,East,Guwahati,Returning,Card
+ORD00150,2024-02-18,Jeans,Clothing,2,1500,3000,West,Surat,New,UPI
+ORD00743,2024-02-19,Belt,Accessories,1,480,480,East,Guwahati,Returning,Online
+ORD00765,2024-02-19,Pen Set,Stationery,5,300,1500,South,Chennai,New,Cash
+ORD00300,2024-02-20,Pen Set,Stationery,1,300,300,East,Kolkata,Returning,Online
+ORD00585,2024-02-20,Headphones,Electronics,4,3200,12800,East,Bhubaneswar,Returning,UPI
+ORD00116,2024-02-21,Tablet,Electronics,2,18000,36000,North,Ludhiana,Returning,Online
+ORD00416,2024-02-21,Cooking Oil,Grocery,1,160,160,West,Pune,Returning,Card
+ORD00627,2024-02-21,Tea,Grocery,1,210,210,North,Delhi,Returning,Online
+ORD00077,2024-02-22,Jeans,Clothing,1,1500,1500,West,Mumbai,Returning,UPI
+ORD00090,2024-02-22,Smartphone,Electronics,2,24500,49000,South,Hyderabad,Returning,Cash
+ORD00459,2024-02-22,Wallet,Accessories,2,650,1300,North,Jaipur,Returning,Card
+ORD00605,2024-02-22,Smartphone,Electronics,1,24500,24500,West,Pune,New,UPI
+ORD00466,2024-02-23,Cap,Accessories,4,380,1520,West,Ahmedabad,Returning,UPI
+ORD00492,2024-02-23,Cooking Oil,Grocery,2,160,320,West,Pune,Returning,Cash
+ORD00629,2024-02-23,Dairy Pack,Grocery,4,120,480,West,Ahmedabad,Returning,UPI
+ORD00079,2024-02-24,Backpack,Accessories,2,1200,2400,West,Ahmedabad,New,Card
+ORD00429,2024-02-24,Notebook,Stationery,3,150,450,West,Surat,New,Cash
+ORD00555,2024-02-24,Sweater,Clothing,3,1300,3900,North,Jaipur,Returning,Card
+ORD00050,2024-02-25,Desk Organizer,Stationery,1,750,750,North,Jaipur,Returning,Online
+ORD00318,2024-02-25,Sweater,Clothing,1,1300,1300,West,Mumbai,Returning,Card
+ORD00411,2024-02-25,Desk Organizer,Stationery,3,750,2250,East,Patna,New,Cash
+ORD00652,2024-02-25,Rice,Grocery,3,140,420,East,Kolkata,New,Card
+ORD00236,2024-02-26,Tea,Grocery,6,210,1260,West,Surat,Returning,Card
+ORD00723,2024-02-26,Dairy Pack,Grocery,3,120,360,East,Kolkata,New,UPI
+ORD00717,2024-02-28,Bluetooth Speaker,Electronics,4,2100,8400,South,Chennai,Returning,UPI
+ORD00795,2024-02-28,T-Shirt,Clothing,5,550,2750,South,Bangalore,New,Card
+ORD00322,2024-02-29,Belt,Accessories,1,480,480,East,Kolkata,New,Online
+ORD00464,2024-02-29,Backpack,Accessories,3,1200,3600,North,Delhi,Returning,Cash
+ORD00570,2024-02-29,Highlighters,Stationery,4,90,360,South,Cochin,Returning,Online
+ORD00778,2024-02-29,Dairy Pack,Grocery,5,120,600,North,Jaipur,New,Cash
+ORD00192,2024-03-03,Stapler,Stationery,3,450,1350,South,Cochin,New,Card
+ORD00391,2024-03-03,Bluetooth Speaker,Electronics,3,2100,6300,North,Chandigarh,Returning,Cash
+ORD00462,2024-03-04,Laptop,Electronics,1,55000,55000,West,Pune,New,Cash
+ORD00074,2024-03-05,Spices,Grocery,2,95,190,North,Jaipur,Returning,UPI
+ORD00726,2024-03-05,Tea,Grocery,6,210,1260,West,Surat,New,Online
+ORD00179,2024-03-06,T-Shirt,Clothing,3,550,1650,South,Hyderabad,Returning,UPI
+ORD00407,2024-03-06,Dairy Pack,Grocery,3,120,360,East,Patna,New,UPI
+ORD00722,2024-03-06,Belt,Accessories,4,480,1920,East,Bhubaneswar,Returning,UPI
+ORD00214,2024-03-07,Notebook,Stationery,10,150,1500,South,Hyderabad,Returning,Card
+ORD00389,2024-03-07,Spices,Grocery,2,95,190,North,Delhi,New,UPI
+ORD00477,2024-03-07,Dairy Pack,Grocery,6,120,720,West,Mumbai,Returning,Online
+ORD00622,2024-03-07,Desk Organizer,Stationery,1,750,750,East,Kolkata,New,UPI
+ORD00305,2024-03-08,Rice,Grocery,1,140,140,East,Bhubaneswar,New,UPI
+ORD00475,2024-03-08,Belt,Accessories,1,480,480,West,Surat,Returning,UPI
+ORD00789,2024-03-08,Tablet,Electronics,1,18000,18000,West,Mumbai,Returning,Card
+ORD00197,2024-03-09,Headphones,Electronics,3,3200,9600,East,Patna,Returning,UPI
+ORD00253,2024-03-09,Desk Organizer,Stationery,4,750,3000,North,Ludhiana,Returning,UPI
+ORD00664,2024-03-09,Jeans,Clothing,2,1500,3000,South,Chennai,New,UPI
+ORD00334,2024-03-10,Tablet,Electronics,2,18000,36000,East,Kolkata,Returning,Online
+ORD00405,2024-03-10,Bluetooth Speaker,Electronics,3,2100,6300,East,Guwahati,Returning,Card
+ORD00643,2024-03-10,Jacket,Clothing,1,2200,2200,North,Delhi,New,Card
+ORD00693,2024-03-10,Tea,Grocery,6,210,1260,South,Cochin,Returning,UPI
+ORD00727,2024-03-10,Bluetooth Speaker,Electronics,4,2100,8400,South,Chennai,New,Online
+ORD00453,2024-03-11,Sweater,Clothing,2,1300,2600,South,Hyderabad,New,Online
+ORD00558,2024-03-11,Sweater,Clothing,4,1300,5200,East,Bhubaneswar,Returning,UPI
+ORD00635,2024-03-11,Cap,Accessories,2,380,760,East,Patna,New,UPI
+ORD00659,2024-03-11,Pen Set,Stationery,4,300,1200,East,Patna,Returning,UPI
+ORD00213,2024-03-12,Pen Set,Stationery,4,300,1200,South,Hyderabad,Returning,Cash
+ORD00358,2024-03-12,Cap,Accessories,1,380,380,South,Cochin,Returning,Cash
+ORD00760,2024-03-12,Desk Organizer,Stationery,2,750,1500,West,Surat,New,UPI
+ORD00810,2024-03-12,Highlighters,Stationery,1,90,90,South,Hyderabad,Returning,UPI
+ORD00131,2024-03-13,Desk Organizer,Stationery,1,750,750,West,Ahmedabad,Returning,UPI
+ORD00409,2024-03-13,Cap,Accessories,4,380,1520,East,Patna,Returning,Cash
+ORD00731,2024-03-13,Sunglasses,Accessories,1,950,950,North,Delhi,Returning,Online
+ORD00122,2024-03-14,Smartphone,Electronics,3,24500,73500,South,Cochin,Returning,Card
+ORD00816,2024-03-14,Cooking Oil,Grocery,1,160,160,East,Guwahati,New,UPI
+ORD00245,2024-03-15,Cap,Accessories,3,380,1140,North,Chandigarh,Returning,Card
+ORD00168,2024-03-16,Jeans,Clothing,3,1500,4500,North,Ludhiana,New,Online
+ORD00238,2024-03-16,Stapler,Stationery,4,450,1800,South,Cochin,New,UPI
+ORD00648,2024-03-16,Rice,Grocery,5,140,700,East,Kolkata,Returning,Card
+ORD00112,2024-03-17,Headphones,Electronics,4,3200,12800,East,Bhubaneswar,Returning,UPI
+ORD00177,2024-03-17,Rice,Grocery,5,140,700,East,Guwahati,New,UPI
+ORD00676,2024-03-17,Backpack,Accessories,3,1200,3600,West,Pune,Returning,UPI
+ORD00754,2024-03-17,Smartphone,Electronics,2,24500,49000,North,Ludhiana,Returning,Cash
+ORD00763,2024-03-17,Bluetooth Speaker,Electronics,5,2100,10500,West,Surat,Returning,Online
+ORD00239,2024-03-18,Bluetooth Speaker,Electronics,4,2100,8400,South,Chennai,New,Card
+ORD00321,2024-03-18,Cooking Oil,Grocery,5,160,800,South,Cochin,Returning,UPI
+ORD00662,2024-03-18,Belt,Accessories,3,480,1440,East,Guwahati,New,UPI
+ORD00013,2024-03-19,Wallet,Accessories,1,650,650,South,Cochin,New,Cash
+ORD00017,2024-03-19,T-Shirt,Clothing,2,550,1100,South,Hyderabad,Returning,UPI
+ORD00418,2024-03-19,Jacket,Clothing,2,2200,4400,East,Patna,New,Card
+ORD00621,2024-03-19,Rice,Grocery,5,140,700,South,Cochin,New,UPI
+ORD00030,2024-03-20,Belt,Accessories,4,480,1920,East,Bhubaneswar,New,Online
+ORD00384,2024-03-20,Desk Organizer,Stationery,1,750,750,East,Patna,New,Card
+ORD00227,2024-03-22,Laptop,Electronics,1,55000,55000,West,Ahmedabad,Returning,UPI
+ORD00258,2024-03-22,Headphones,Electronics,3,3200,9600,North,Jaipur,New,Cash
+ORD00675,2024-03-22,Backpack,Accessories,3,1200,3600,West,Surat,Returning,Online
+ORD00805,2024-03-23,Desk Organizer,Stationery,2,750,1500,South,Bangalore,Returning,UPI
+ORD00413,2024-03-24,T-Shirt,Clothing,2,550,1100,East,Guwahati,Returning,UPI
+ORD00665,2024-03-24,Tea,Grocery,2,210,420,West,Pune,Returning,UPI
+ORD00461,2024-03-25,Pen Set,Stationery,4,300,1200,East,Bhubaneswar,Returning,UPI
+ORD00028,2024-03-26,Tablet,Electronics,1,18000,18000,North,Delhi,Returning,Online
+ORD00075,2024-03-26,Cap,Accessories,3,380,1140,West,Pune,Returning,Card
+ORD00204,2024-03-26,Notebook,Stationery,8,150,1200,East,Bhubaneswar,Returning,Card
+ORD00589,2024-03-26,Cooking Oil,Grocery,2,160,320,West,Mumbai,New,Card
+ORD00612,2024-03-26,Pen Set,Stationery,1,300,300,North,Delhi,New,Card
+ORD00165,2024-03-28,Belt,Accessories,3,480,1440,West,Ahmedabad,New,Cash
+ORD00547,2024-03-28,Wallet,Accessories,4,650,2600,East,Guwahati,Returning,UPI
+ORD00211,2024-03-29,Sweater,Clothing,4,1300,5200,East,Patna,New,Online
+ORD00129,2024-03-30,Wallet,Accessories,4,650,2600,North,Delhi,Returning,Card
+ORD00567,2024-03-30,Spices,Grocery,3,95,285,East,Guwahati,Returning,UPI
+ORD00578,2024-03-30,Dress,Clothing,3,1800,5400,West,Mumbai,Returning,Card
+ORD00692,2024-03-30,Sunglasses,Accessories,1,950,950,North,Chandigarh,Returning,UPI
+ORD00169,2024-03-31,Headphones,Electronics,1,3200,3200,South,Bangalore,New,Cash
+ORD00292,2024-04-01,Jacket,Clothing,2,2200,4400,East,Kolkata,Returning,UPI
+ORD00557,2024-04-01,Belt,Accessories,4,480,1920,East,Patna,New,UPI
+ORD00628,2024-04-01,Jeans,Clothing,3,1500,4500,South,Bangalore,Returning,Card
+ORD00752,2024-04-01,Rice,Grocery,4,140,560,East,Guwahati,Returning,Card
+ORD00781,2024-04-01,Sweater,Clothing,4,1300,5200,North,Delhi,Returning,Cash
+ORD00102,2024-04-02,Spices,Grocery,3,95,285,North,Chandigarh,Returning,Card
+ORD00476,2024-04-02,Pen Set,Stationery,8,300,2400,North,Delhi,New,UPI
+ORD00688,2024-04-02,Cap,Accessories,4,380,1520,East,Guwahati,Returning,UPI
+ORD00738,2024-04-02,Jacket,Clothing,2,2200,4400,South,Bangalore,New,UPI
+ORD00082,2024-04-03,Smartwatch,Electronics,2,9500,19000,West,Surat,New,UPI
+ORD00408,2024-04-03,Stapler,Stationery,1,450,450,South,Cochin,Returning,UPI
+ORD00573,2024-04-03,Wallet,Accessories,3,650,1950,North,Chandigarh,New,Card
+ORD00508,2024-04-04,Stapler,Stationery,2,450,900,East,Bhubaneswar,New,UPI
+ORD00254,2024-04-05,Smartphone,Electronics,2,24500,49000,West,Ahmedabad,New,UPI
+ORD00328,2024-04-05,Bluetooth Speaker,Electronics,5,2100,10500,South,Chennai,Returning,UPI
+ORD00333,2024-04-05,Sweater,Clothing,2,1300,2600,West,Pune,Returning,UPI
+ORD00434,2024-04-06,Cooking Oil,Grocery,1,160,160,South,Hyderabad,New,Card
+ORD00024,2024-04-07,Dress,Clothing,2,1800,3600,South,Cochin,New,UPI
+ORD00026,2024-04-07,Bluetooth Speaker,Electronics,2,2100,4200,North,Ludhiana,Returning,Cash
+ORD00670,2024-04-07,Notebook,Stationery,2,150,300,West,Surat,Returning,UPI
+ORD00087,2024-04-08,Highlighters,Stationery,6,90,540,East,Bhubaneswar,New,Card
+ORD00426,2024-04-08,Smartwatch,Electronics,1,9500,9500,South,Bangalore,Returning,Cash
+ORD00513,2024-04-08,Dress,Clothing,3,1800,5400,East,Guwahati,Returning,Card
+ORD00059,2024-04-09,Cap,Accessories,5,380,1900,South,Chennai,Returning,Online
+ORD00184,2024-04-09,Smartwatch,Electronics,2,9500,19000,East,Patna,Returning,Card
+ORD00524,2024-04-09,Dairy Pack,Grocery,3,120,360,East,Patna,New,Card
+ORD00378,2024-04-10,Headphones,Electronics,4,3200,12800,South,Bangalore,Returning,UPI
+ORD00002,2024-04-11,Smartphone,Electronics,3,24500,73500,West,Pune,New,UPI
+ORD00047,2024-04-12,Notebook,Stationery,5,150,750,South,Cochin,Returning,Online
+ORD00419,2024-04-12,Sweater,Clothing,4,1300,5200,North,Delhi,New,UPI
+ORD00647,2024-04-12,Cap,Accessories,2,380,760,South,Cochin,Returning,Card
+ORD00818,2024-04-12,Jacket,Clothing,1,2200,2200,North,Chandigarh,New,UPI
+ORD00673,2024-04-13,Tea,Grocery,6,210,1260,South,Cochin,New,UPI
+ORD00039,2024-04-14,Stapler,Stationery,3,450,1350,North,Jaipur,New,UPI
+ORD00515,2024-04-15,Bluetooth Speaker,Electronics,1,2100,2100,North,Jaipur,Returning,Card
+ORD00701,2024-04-15,Laptop,Electronics,1,55000,55000,East,Kolkata,Returning,Online
+ORD00298,2024-04-16,Desk Organizer,Stationery,1,750,750,North,Delhi,New,Online
+ORD00689,2024-04-16,Pen Set,Stationery,2,300,600,South,Chennai,New,UPI
+ORD00315,2024-04-17,Dress,Clothing,3,1800,5400,South,Chennai,Returning,UPI
+ORD00455,2024-04-17,Laptop,Electronics,2,55000,110000,West,Ahmedabad,Returning,Cash
+ORD00523,2024-04-17,Smartphone,Electronics,2,24500,49000,South,Cochin,Returning,Online
+ORD00020,2024-04-18,Smartwatch,Electronics,2,9500,19000,South,Bangalore,New,Online
+ORD00347,2024-04-18,Sunglasses,Accessories,2,950,1900,West,Mumbai,Returning,Card
+ORD00246,2024-04-19,Rice,Grocery,4,140,560,East,Bhubaneswar,Returning,UPI
+ORD00327,2024-04-19,Spices,Grocery,6,95,570,North,Chandigarh,Returning,Card
+ORD00357,2024-04-19,Tablet,Electronics,2,18000,36000,South,Chennai,Returning,Cash
+ORD00149,2024-04-20,Bluetooth Speaker,Electronics,5,2100,10500,West,Mumbai,Returning,UPI
+ORD00386,2024-04-20,Notebook,Stationery,2,150,300,East,Kolkata,New,UPI
+ORD00265,2024-04-21,Sunglasses,Accessories,3,950,2850,North,Delhi,New,UPI
+ORD00495,2024-04-21,Tablet,Electronics,3,18000,54000,East,Bhubaneswar,Returning,Online
+ORD00606,2024-04-21,Cooking Oil,Grocery,4,160,640,East,Kolkata,New,Cash
+ORD00127,2024-04-22,Highlighters,Stationery,3,90,270,North,Ludhiana,Returning,Card
+ORD00780,2024-04-22,T-Shirt,Clothing,4,550,2200,North,Jaipur,Returning,Online
+ORD00450,2024-04-23,Jacket,Clothing,1,2200,2200,North,Jaipur,Returning,Online
+ORD00509,2024-04-23,Spices,Grocery,3,95,285,North,Chandigarh,Returning,Card
+ORD00154,2024-04-24,Jacket,Clothing,2,2200,4400,East,Kolkata,Returning,Card
+ORD00534,2024-04-24,Dress,Clothing,2,1800,3600,East,Guwahati,Returning,Cash
+ORD00503,2024-04-25,Headphones,Electronics,4,3200,12800,North,Jaipur,Returning,UPI
+ORD00119,2024-04-26,Sweater,Clothing,3,1300,3900,East,Kolkata,Returning,Card
+ORD00433,2024-04-26,Jacket,Clothing,1,2200,2200,North,Ludhiana,New,UPI
+ORD00803,2024-04-26,Dress,Clothing,2,1800,3600,West,Pune,Returning,Card
+ORD00574,2024-04-27,Spices,Grocery,2,95,190,South,Bangalore,Returning,Online
+ORD00779,2024-04-27,Highlighters,Stationery,3,90,270,North,Ludhiana,New,UPI
+ORD00274,2024-05-01,Dairy Pack,Grocery,3,120,360,East,Bhubaneswar,Returning,UPI
+ORD00361,2024-05-02,Dress,Clothing,1,1800,1800,South,Bangalore,Returning,Card
+ORD00535,2024-05-02,Dairy Pack,Grocery,6,120,720,East,Kolkata,New,UPI
+ORD00084,2024-05-03,Jeans,Clothing,3,1500,4500,North,Delhi,New,Card
+ORD00277,2024-05-03,Sweater,Clothing,4,1300,5200,East,Patna,New,Cash
+ORD00316,2024-05-03,Rice,Grocery,3,140,420,West,Surat,Returning,Cash
+ORD00398,2024-05-03,Dress,Clothing,3,1800,5400,West,Pune,Returning,Cash
+ORD00438,2024-05-03,Smartwatch,Electronics,1,9500,9500,South,Cochin,Returning,Cash
+ORD00247,2024-05-04,Desk Organizer,Stationery,2,750,1500,South,Hyderabad,New,UPI
+ORD00644,2024-05-04,Belt,Accessories,2,480,960,West,Surat,Returning,Cash
+ORD00272,2024-05-05,Smartphone,Electronics,1,24500,24500,South,Chennai,New,UPI
+ORD00373,2024-05-05,Notebook,Stationery,2,150,300,North,Jaipur,Returning,Cash
+ORD00669,2024-05-05,Cap,Accessories,1,380,380,West,Mumbai,Returning,UPI
+ORD00021,2024-05-06,Highlighters,Stationery,1,90,90,South,Hyderabad,New,UPI
+ORD00359,2024-05-06,Belt,Accessories,2,480,960,North,Ludhiana,Returning,Card
+ORD00395,2024-05-07,Smartwatch,Electronics,3,9500,28500,North,Jaipur,New,UPI
+ORD00072,2024-05-09,Tea,Grocery,4,210,840,East,Bhubaneswar,Returning,Card
+ORD00091,2024-05-09,Belt,Accessories,1,480,480,North,Chandigarh,New,Cash
+ORD00736,2024-05-09,Smartphone,Electronics,2,24500,49000,North,Jaipur,Returning,Online
+ORD00372,2024-05-10,T-Shirt,Clothing,2,550,1100,West,Surat,Returning,Cash
+ORD00744,2024-05-10,Belt,Accessories,1,480,480,East,Bhubaneswar,New,Card
+ORD00130,2024-05-11,Tablet,Electronics,1,18000,18000,South,Hyderabad,Returning,Online
+ORD00191,2024-05-11,Highlighters,Stationery,1,90,90,South,Cochin,Returning,Online
+ORD00750,2024-05-11,Desk Organizer,Stationery,3,750,2250,West,Surat,Returning,UPI
+ORD00751,2024-05-12,Desk Organizer,Stationery,1,750,750,South,Chennai,New,Card
+ORD00753,2024-05-12,Tablet,Electronics,2,18000,36000,West,Surat,New,UPI
+ORD00387,2024-05-13,Spices,Grocery,3,95,285,East,Bhubaneswar,New,Cash
+ORD00586,2024-05-13,Headphones,Electronics,3,3200,9600,South,Cochin,Returning,Cash
+ORD00619,2024-05-14,Cap,Accessories,3,380,1140,East,Patna,New,Cash
+ORD00038,2024-05-15,Cap,Accessories,2,380,760,North,Ludhiana,Returning,Cash
+ORD00095,2024-05-15,T-Shirt,Clothing,2,550,1100,East,Kolkata,Returning,Card
+ORD00097,2024-05-15,Bluetooth Speaker,Electronics,2,2100,4200,North,Ludhiana,Returning,UPI
+ORD00221,2024-05-15,Rice,Grocery,5,140,700,North,Delhi,New,UPI
+ORD00046,2024-05-16,Desk Organizer,Stationery,2,750,1500,South,Cochin,Returning,Online
+ORD00342,2024-05-16,Jeans,Clothing,3,1500,4500,East,Bhubaneswar,Returning,Card
+ORD00010,2024-05-17,Smartphone,Electronics,2,24500,49000,East,Patna,Returning,UPI
+ORD00337,2024-05-17,Stapler,Stationery,1,450,450,South,Cochin,Returning,Cash
+ORD00473,2024-05-17,Jeans,Clothing,3,1500,4500,South,Hyderabad,New,Card
+ORD00080,2024-05-18,Highlighters,Stationery,6,90,540,West,Pune,New,UPI
+ORD00297,2024-05-18,Notebook,Stationery,9,150,1350,North,Jaipur,New,Online
+ORD00582,2024-05-18,Laptop,Electronics,1,55000,55000,West,Pune,Returning,UPI
+ORD00159,2024-05-19,Pen Set,Stationery,2,300,600,North,Jaipur,Returning,Cash
+ORD00474,2024-05-19,Jacket,Clothing,2,2200,4400,North,Jaipur,New,Card
+ORD00604,2024-05-19,Wallet,Accessories,4,650,2600,South,Bangalore,New,UPI
+ORD00697,2024-05-19,Smartphone,Electronics,1,24500,24500,West,Ahmedabad,Returning,Card
+ORD00063,2024-05-21,Highlighters,Stationery,6,90,540,West,Surat,New,Card
+ORD00428,2024-05-21,Notebook,Stationery,7,150,1050,East,Kolkata,New,Card
+ORD00445,2024-05-21,Rice,Grocery,3,140,420,East,Guwahati,New,Online
+ORD00529,2024-05-21,Wallet,Accessories,4,650,2600,East,Kolkata,New,UPI
+ORD00775,2024-05-21,Cap,Accessories,2,380,760,East,Patna,Returning,UPI
+ORD00048,2024-05-22,Laptop,Electronics,2,55000,110000,West,Pune,New,Cash
+ORD00081,2024-05-22,Dress,Clothing,1,1800,1800,West,Ahmedabad,New,Card
+ORD00393,2024-05-23,Sweater,Clothing,3,1300,3900,North,Jaipur,New,Online
+ORD00542,2024-05-23,Jeans,Clothing,3,1500,4500,North,Chandigarh,New,Cash
+ORD00036,2024-05-25,Jeans,Clothing,2,1500,3000,South,Hyderabad,Returning,Online
+ORD00218,2024-05-25,Spices,Grocery,5,95,475,South,Hyderabad,Returning,Card
+ORD00055,2024-05-26,Wallet,Accessories,3,650,1950,West,Ahmedabad,New,UPI
+ORD00229,2024-05-26,Pen Set,Stationery,8,300,2400,West,Ahmedabad,New,Card
+ORD00123,2024-05-27,Tea,Grocery,4,210,840,South,Cochin,New,Cash
+ORD00243,2024-05-27,Jeans,Clothing,2,1500,3000,East,Patna,New,Card
+ORD00244,2024-05-27,Sweater,Clothing,3,1300,3900,South,Hyderabad,Returning,UPI
+ORD00336,2024-05-27,Smartphone,Electronics,3,24500,73500,South,Bangalore,New,Card
+ORD00677,2024-05-27,Wallet,Accessories,4,650,2600,South,Chennai,New,Card
+ORD00096,2024-05-29,Laptop,Electronics,2,55000,110000,North,Delhi,New,Card
+ORD00801,2024-05-29,Bluetooth Speaker,Electronics,1,2100,2100,North,Jaipur,Returning,Card
+ORD00449,2024-05-30,Desk Organizer,Stationery,2,750,1500,West,Ahmedabad,Returning,UPI
+ORD00053,2024-06-02,Rice,Grocery,1,140,140,South,Hyderabad,Returning,UPI
+ORD00212,2024-06-02,Desk Organizer,Stationery,3,750,2250,West,Ahmedabad,Returning,UPI
+ORD00721,2024-06-02,Stapler,Stationery,3,450,1350,East,Guwahati,New,UPI
+ORD00350,2024-06-03,Smartwatch,Electronics,3,9500,28500,West,Pune,Returning,Online
+ORD00360,2024-06-03,Jeans,Clothing,3,1500,4500,East,Bhubaneswar,Returning,UPI
+ORD00465,2024-06-03,T-Shirt,Clothing,1,550,550,West,Ahmedabad,Returning,Cash
+ORD00135,2024-06-04,Desk Organizer,Stationery,1,750,750,West,Surat,New,Cash
+ORD00171,2024-06-04,Sunglasses,Accessories,3,950,2850,East,Patna,New,UPI
+ORD00281,2024-06-04,Tablet,Electronics,2,18000,36000,North,Jaipur,Returning,Online
+ORD00331,2024-06-05,Desk Organizer,Stationery,2,750,1500,South,Chennai,Returning,Card
+ORD00646,2024-06-05,Jacket,Clothing,1,2200,2200,West,Pune,New,UPI
+ORD00420,2024-06-06,Laptop,Electronics,1,55000,55000,North,Ludhiana,Returning,UPI
+ORD00658,2024-06-08,Smartwatch,Electronics,2,9500,19000,South,Bangalore,New,UPI
+ORD00241,2024-06-09,Dress,Clothing,2,1800,3600,South,Hyderabad,Returning,UPI
+ORD00355,2024-06-09,Spices,Grocery,1,95,95,South,Cochin,New,UPI
+ORD00668,2024-06-09,Wallet,Accessories,4,650,2600,East,Guwahati,New,Cash
+ORD00745,2024-06-09,Jeans,Clothing,1,1500,1500,West,Pune,Returning,UPI
+ORD00653,2024-06-10,Bluetooth Speaker,Electronics,1,2100,2100,North,Chandigarh,New,Card
+ORD00114,2024-06-11,Wallet,Accessories,1,650,650,South,Cochin,New,UPI
+ORD00304,2024-06-11,Laptop,Electronics,2,55000,110000,North,Chandigarh,Returning,UPI
+ORD00527,2024-06-11,Spices,Grocery,2,95,190,East,Kolkata,New,Cash
+ORD00224,2024-06-12,Jeans,Clothing,3,1500,4500,West,Ahmedabad,Returning,Card
+ORD00284,2024-06-12,Desk Organizer,Stationery,4,750,3000,East,Guwahati,Returning,UPI
+ORD00312,2024-06-12,Dairy Pack,Grocery,4,120,480,South,Bangalore,Returning,Cash
+ORD00704,2024-06-12,Jeans,Clothing,3,1500,4500,East,Bhubaneswar,New,Card
+ORD00808,2024-06-12,Rice,Grocery,4,140,560,East,Guwahati,Returning,UPI
+ORD00113,2024-06-13,Jacket,Clothing,2,2200,4400,West,Ahmedabad,Returning,UPI
+ORD00100,2024-06-14,Stapler,Stationery,4,450,1800,West,Surat,New,UPI
+ORD00403,2024-06-14,Tablet,Electronics,1,18000,18000,West,Pune,Returning,Card
+ORD00610,2024-06-14,Rice,Grocery,3,140,420,South,Bangalore,Returning,UPI
+ORD00767,2024-06-15,Laptop,Electronics,2,55000,110000,South,Cochin,New,UPI
+ORD00162,2024-06-16,Headphones,Electronics,3,3200,9600,North,Jaipur,Returning,UPI
+ORD00234,2024-06-16,Tablet,Electronics,1,18000,18000,East,Guwahati,New,Online
+ORD00640,2024-06-16,Belt,Accessories,2,480,960,North,Delhi,New,Cash
+ORD00141,2024-06-17,Tablet,Electronics,1,18000,18000,South,Bangalore,Returning,UPI
+ORD00248,2024-06-18,Cap,Accessories,4,380,1520,North,Jaipur,Returning,Cash
+ORD00319,2024-06-18,Jacket,Clothing,2,2200,4400,South,Bangalore,Returning,Cash
+ORD00526,2024-06-18,Smartphone,Electronics,2,24500,49000,North,Ludhiana,New,UPI
+ORD00757,2024-06-19,Bluetooth Speaker,Electronics,3,2100,6300,South,Cochin,New,UPI
+ORD00057,2024-06-20,Spices,Grocery,5,95,475,West,Mumbai,New,UPI
+ORD00064,2024-06-20,Sunglasses,Accessories,2,950,1900,West,Surat,New,Card
+ORD00370,2024-06-20,Spices,Grocery,1,95,95,East,Bhubaneswar,Returning,Cash
+ORD00782,2024-06-20,Sweater,Clothing,2,1300,2600,West,Pune,Returning,Online
+ORD00220,2024-06-21,Dress,Clothing,3,1800,5400,South,Bangalore,New,UPI
+ORD00156,2024-06-22,Sunglasses,Accessories,2,950,1900,North,Delhi,New,UPI
+ORD00232,2024-06-22,Tea,Grocery,3,210,630,West,Mumbai,New,Cash
+ORD00415,2024-06-22,Cooking Oil,Grocery,1,160,160,East,Patna,Returning,UPI
+ORD00614,2024-06-22,Rice,Grocery,5,140,700,South,Bangalore,New,Cash
+ORD00111,2024-06-23,Dairy Pack,Grocery,4,120,480,South,Bangalore,Returning,Card
+ORD00180,2024-06-23,Belt,Accessories,2,480,960,North,Ludhiana,New,Card
+ORD00348,2024-06-24,Headphones,Electronics,4,3200,12800,West,Ahmedabad,Returning,Cash
+ORD00572,2024-06-24,Tea,Grocery,6,210,1260,North,Jaipur,New,Card
+ORD00590,2024-06-24,Stapler,Stationery,2,450,900,East,Guwahati,Returning,Cash
+ORD00160,2024-06-25,Belt,Accessories,1,480,480,West,Surat,New,Card
+ORD00599,2024-06-25,Rice,Grocery,2,140,280,East,Kolkata,Returning,UPI
+ORD00078,2024-06-26,Cap,Accessories,1,380,380,East,Kolkata,Returning,UPI
+ORD00479,2024-06-26,Sunglasses,Accessories,2,950,1900,South,Chennai,New,UPI
+ORD00566,2024-06-26,Stapler,Stationery,3,450,1350,North,Ludhiana,Returning,UPI
+ORD00713,2024-06-27,Smartphone,Electronics,2,24500,49000,North,Ludhiana,Returning,UPI
+ORD00439,2024-06-28,Highlighters,Stationery,5,90,450,East,Patna,Returning,UPI
+ORD00814,2024-06-28,Highlighters,Stationery,3,90,270,East,Bhubaneswar,New,Cash
+ORD00630,2024-06-29,Stapler,Stationery,4,450,1800,South,Cochin,Returning,UPI
+ORD00796,2024-06-29,Dairy Pack,Grocery,3,120,360,West,Pune,Returning,UPI
+ORD00293,2024-06-30,Stapler,Stationery,3,450,1350,North,Jaipur,New,UPI
+ORD00399,2024-06-30,T-Shirt,Clothing,4,550,2200,East,Patna,Returning,Online
+ORD00487,2024-06-30,Smartphone,Electronics,2,24500,49000,East,Kolkata,Returning,Card
+ORD00043,2024-07-02,Rice,Grocery,1,140,140,South,Hyderabad,New,Online
+ORD00519,2024-07-02,Cap,Accessories,1,380,380,North,Delhi,Returning,UPI
+ORD00309,2024-07-03,Smartwatch,Electronics,1,9500,9500,South,Hyderabad,New,UPI
+ORD00362,2024-07-03,Jeans,Clothing,1,1500,1500,West,Surat,Returning,Cash
+ORD00611,2024-07-03,T-Shirt,Clothing,2,550,1100,South,Chennai,New,UPI
+ORD00632,2024-07-03,Jeans,Clothing,2,1500,3000,South,Cochin,Returning,Online
+ORD00012,2024-07-04,Laptop,Electronics,2,55000,110000,South,Hyderabad,Returning,Card
+ORD00018,2024-07-04,Tablet,Electronics,1,18000,18000,East,Kolkata,Returning,UPI
+ORD00591,2024-07-04,Tea,Grocery,4,210,840,South,Hyderabad,Returning,Card
+ORD00485,2024-07-05,Cap,Accessories,3,380,1140,East,Patna,Returning,UPI
+ORD00528,2024-07-05,Dress,Clothing,3,1800,5400,West,Ahmedabad,Returning,Cash
+ORD00581,2024-07-05,Highlighters,Stationery,3,90,270,East,Guwahati,New,UPI
+ORD00711,2024-07-05,Sweater,Clothing,3,1300,3900,North,Chandigarh,New,Card
+ORD00230,2024-07-06,Cooking Oil,Grocery,4,160,640,North,Jaipur,Returning,UPI
+ORD00556,2024-07-06,Dairy Pack,Grocery,5,120,600,South,Hyderabad,New,UPI
+ORD00794,2024-07-06,Backpack,Accessories,2,1200,2400,East,Guwahati,New,UPI
+ORD00172,2024-07-07,Jacket,Clothing,1,2200,2200,East,Kolkata,New,UPI
+ORD00202,2024-07-07,Highlighters,Stationery,4,90,360,West,Ahmedabad,Returning,UPI
+ORD00377,2024-07-07,Desk Organizer,Stationery,1,750,750,North,Ludhiana,New,UPI
+ORD00279,2024-07-08,Tea,Grocery,4,210,840,South,Bangalore,New,Cash
+ORD00186,2024-07-09,Pen Set,Stationery,8,300,2400,West,Pune,Returning,Cash
+ORD00432,2024-07-09,Desk Organizer,Stationery,3,750,2250,West,Pune,New,UPI
+ORD00267,2024-07-10,Laptop,Electronics,2,55000,110000,North,Jaipur,Returning,Online
+ORD00444,2024-07-10,Tea,Grocery,6,210,1260,East,Guwahati,Returning,Cash
+ORD00313,2024-07-11,Bluetooth Speaker,Electronics,3,2100,6300,East,Guwahati,Returning,UPI
+ORD00005,2024-07-12,Jacket,Clothing,1,2200,2200,North,Ludhiana,Returning,UPI
+ORD00412,2024-07-12,Smartwatch,Electronics,2,9500,19000,North,Chandigarh,Returning,Online
+ORD00505,2024-07-12,Backpack,Accessories,1,1200,1200,South,Bangalore,Returning,UPI
+ORD00004,2024-07-13,Laptop,Electronics,1,55000,55000,West,Pune,Returning,Card
+ORD00071,2024-07-13,Smartwatch,Electronics,2,9500,19000,North,Jaipur,Returning,Cash
+ORD00118,2024-07-13,Highlighters,Stationery,5,90,450,East,Kolkata,Returning,Online
+ORD00286,2024-07-13,Dress,Clothing,1,1800,1800,East,Guwahati,New,Cash
+ORD00579,2024-07-13,Stapler,Stationery,2,450,900,West,Surat,New,Cash
+ORD00421,2024-07-14,Jacket,Clothing,2,2200,4400,West,Mumbai,Returning,Card
+ORD00520,2024-07-14,Bluetooth Speaker,Electronics,4,2100,8400,North,Ludhiana,Returning,Card
+ORD00552,2024-07-14,Jacket,Clothing,2,2200,4400,West,Mumbai,Returning,Card
+ORD00608,2024-07-14,Smartwatch,Electronics,2,9500,19000,South,Chennai,Returning,Cash
+ORD00715,2024-07-15,Sweater,Clothing,4,1300,5200,West,Pune,Returning,UPI
+ORD00549,2024-07-16,Tea,Grocery,4,210,840,East,Guwahati,Returning,Cash
+ORD00396,2024-07-17,Desk Organizer,Stationery,3,750,2250,North,Chandigarh,Returning,UPI
+ORD00029,2024-07-18,Jeans,Clothing,1,1500,1500,West,Surat,Returning,Cash
+ORD00299,2024-07-18,Highlighters,Stationery,5,90,450,South,Chennai,New,UPI
+ORD00178,2024-07-19,Spices,Grocery,6,95,570,East,Bhubaneswar,New,UPI
+ORD00228,2024-07-20,Highlighters,Stationery,1,90,90,West,Surat,Returning,UPI
+ORD00161,2024-07-21,Bluetooth Speaker,Electronics,2,2100,4200,West,Surat,Returning,Card
+ORD00310,2024-07-21,Belt,Accessories,1,480,480,East,Patna,Returning,Cash
+ORD00326,2024-07-21,Pen Set,Stationery,7,300,2100,West,Surat,Returning,Cash
+ORD00601,2024-07-21,T-Shirt,Clothing,4,550,2200,East,Bhubaneswar,New,Online
+ORD00251,2024-07-22,T-Shirt,Clothing,1,550,550,South,Bangalore,New,UPI
+ORD00301,2024-07-22,Smartphone,Electronics,3,24500,73500,West,Ahmedabad,Returning,UPI
+ORD00201,2024-07-23,Smartphone,Electronics,2,24500,49000,South,Hyderabad,New,UPI
+ORD00376,2024-07-24,Rice,Grocery,1,140,140,East,Patna,New,UPI
+ORD00561,2024-07-24,Headphones,Electronics,4,3200,12800,West,Pune,New,UPI
+ORD00345,2024-07-25,Jacket,Clothing,1,2200,2200,South,Cochin,New,Cash
+ORD00085,2024-07-26,Belt,Accessories,2,480,960,West,Surat,Returning,Cash
+ORD00249,2024-07-27,Laptop,Electronics,1,55000,55000,West,Mumbai,Returning,Online
+ORD00517,2024-07-27,Headphones,Electronics,3,3200,9600,North,Delhi,Returning,Card
+ORD00488,2024-07-28,Jacket,Clothing,1,2200,2200,East,Kolkata,New,Cash
+ORD00544,2024-07-29,Smartwatch,Electronics,3,9500,28500,East,Guwahati,Returning,UPI
+ORD00423,2024-07-30,Bluetooth Speaker,Electronics,5,2100,10500,North,Delhi,New,Card
+ORD00598,2024-07-30,Belt,Accessories,3,480,1440,East,Patna,Returning,Card
+ORD00603,2024-07-30,Dress,Clothing,2,1800,3600,South,Hyderabad,New,UPI
+ORD00739,2024-07-30,T-Shirt,Clothing,4,550,2200,North,Jaipur,Returning,UPI
+ORD00188,2024-07-31,Notebook,Stationery,2,150,300,South,Bangalore,Returning,Online
+ORD00260,2024-07-31,Laptop,Electronics,2,55000,110000,South,Cochin,New,UPI
+ORD00543,2024-07-31,Laptop,Electronics,1,55000,55000,South,Hyderabad,Returning,UPI
+ORD00093,2024-08-01,Tablet,Electronics,3,18000,54000,South,Hyderabad,New,Card
+ORD00033,2024-08-02,Dairy Pack,Grocery,1,120,120,South,Bangalore,Returning,Cash
+ORD00380,2024-08-02,Cooking Oil,Grocery,2,160,320,East,Bhubaneswar,New,UPI
+ORD00447,2024-08-02,Wallet,Accessories,3,650,1950,West,Mumbai,Returning,Online
+ORD00054,2024-08-03,Jacket,Clothing,1,2200,2200,East,Guwahati,Returning,UPI
+ORD00066,2024-08-03,Smartwatch,Electronics,1,9500,9500,South,Hyderabad,Returning,Card
+ORD00602,2024-08-04,Bluetooth Speaker,Electronics,1,2100,2100,South,Cochin,Returning,Card
+ORD00060,2024-08-05,Jeans,Clothing,1,1500,1500,West,Pune,Returning,Cash
+ORD00041,2024-08-06,Jeans,Clothing,3,1500,4500,North,Ludhiana,New,Card
+ORD00255,2024-08-06,Tea,Grocery,4,210,840,North,Jaipur,New,Online
+ORD00094,2024-08-07,Highlighters,Stationery,5,90,450,South,Cochin,Returning,Card
+ORD00155,2024-08-07,Dress,Clothing,1,1800,1800,North,Ludhiana,New,Card
+ORD00600,2024-08-08,Notebook,Stationery,2,150,300,East,Guwahati,Returning,UPI
+ORD00302,2024-08-09,Tea,Grocery,4,210,840,East,Guwahati,Returning,Card
+ORD00597,2024-08-10,Bluetooth Speaker,Electronics,5,2100,10500,West,Pune,Returning,UPI
+ORD00107,2024-08-12,Backpack,Accessories,2,1200,2400,West,Pune,New,Cash
+ORD00339,2024-08-12,Smartphone,Electronics,1,24500,24500,South,Cochin,New,Online
+ORD00128,2024-08-13,Jeans,Clothing,2,1500,3000,South,Chennai,Returning,UPI
+ORD00223,2024-08-13,Highlighters,Stationery,2,90,180,East,Bhubaneswar,Returning,UPI
+ORD00349,2024-08-13,Bluetooth Speaker,Electronics,2,2100,4200,North,Chandigarh,New,Online
+ORD00027,2024-08-14,Laptop,Electronics,1,55000,55000,West,Ahmedabad,Returning,Online
+ORD00815,2024-08-14,Cap,Accessories,4,380,1520,East,Kolkata,New,Online
+ORD00746,2024-08-16,Backpack,Accessories,3,1200,3600,North,Delhi,New,UPI
+ORD00504,2024-08-17,Tablet,Electronics,2,18000,36000,East,Patna,Returning,Online
+ORD00173,2024-08-18,Rice,Grocery,1,140,140,East,Guwahati,Returning,UPI
+ORD00187,2024-08-18,Dairy Pack,Grocery,3,120,360,North,Delhi,New,UPI
+ORD00490,2024-08-18,Notebook,Stationery,3,150,450,South,Cochin,New,UPI
+ORD00772,2024-08-18,Highlighters,Stationery,5,90,450,East,Patna,New,UPI
+ORD00385,2024-08-19,Smartwatch,Electronics,1,9500,9500,North,Ludhiana,New,UPI
+ORD00788,2024-08-19,Sweater,Clothing,1,1300,1300,North,Chandigarh,Returning,UPI
+ORD00148,2024-08-20,Bluetooth Speaker,Electronics,3,2100,6300,South,Hyderabad,New,UPI
+ORD00061,2024-08-21,Bluetooth Speaker,Electronics,1,2100,2100,South,Cochin,New,Card
+ORD00110,2024-08-21,Jacket,Clothing,1,2200,2200,East,Guwahati,Returning,Online
+ORD00124,2024-08-21,Headphones,Electronics,3,3200,9600,South,Hyderabad,Returning,Card
+ORD00460,2024-08-21,Jacket,Clothing,2,2200,4400,West,Pune,New,Cash
+ORD00011,2024-08-22,Tablet,Electronics,3,18000,54000,North,Ludhiana,New,UPI
+ORD00034,2024-08-22,Wallet,Accessories,3,650,1950,East,Bhubaneswar,New,Card
+ORD00489,2024-08-22,Laptop,Electronics,1,55000,55000,North,Jaipur,New,Online
+ORD00678,2024-08-22,Laptop,Electronics,1,55000,55000,South,Bangalore,New,UPI
+ORD00783,2024-08-22,Tablet,Electronics,2,18000,36000,South,Chennai,New,Cash
+ORD00270,2024-08-23,Highlighters,Stationery,2,90,180,North,Chandigarh,Returning,UPI
+ORD00443,2024-08-23,Bluetooth Speaker,Electronics,3,2100,6300,East,Bhubaneswar,New,Card
+ORD00758,2024-08-23,Notebook,Stationery,3,150,450,East,Bhubaneswar,Returning,Online
+ORD00388,2024-08-24,Smartwatch,Electronics,1,9500,9500,South,Cochin,Returning,UPI
+ORD00525,2024-08-24,Tablet,Electronics,3,18000,54000,North,Delhi,Returning,Online
+ORD00785,2024-08-24,Tablet,Electronics,2,18000,36000,South,Cochin,Returning,Card
+ORD00225,2024-08-26,Wallet,Accessories,2,650,1300,East,Bhubaneswar,Returning,Cash
+ORD00618,2024-08-27,Sweater,Clothing,3,1300,3900,East,Patna,Returning,UPI
+ORD00710,2024-08-27,Highlighters,Stationery,6,90,540,North,Jaipur,New,UPI
+ORD00117,2024-08-28,Laptop,Electronics,1,55000,55000,West,Surat,Returning,Online
+ORD00480,2024-08-28,Tablet,Electronics,3,18000,54000,West,Mumbai,New,Online
+ORD00266,2024-08-29,Headphones,Electronics,1,3200,3200,North,Delhi,Returning,Cash
+ORD00452,2024-08-29,Notebook,Stationery,3,150,450,East,Guwahati,New,UPI
+ORD00580,2024-08-29,Dress,Clothing,2,1800,3600,North,Ludhiana,New,Card
+ORD00707,2024-08-29,Headphones,Electronics,1,3200,3200,South,Hyderabad,Returning,Cash
+ORD00820,2024-08-29,Smartphone,Electronics,3,24500,73500,West,Pune,New,Online
+ORD00583,2024-08-30,Sweater,Clothing,2,1300,2600,South,Bangalore,New,Online
+ORD00295,2024-08-31,Smartphone,Electronics,3,24500,73500,South,Chennai,New,Card
+ORD00323,2024-08-31,Tea,Grocery,3,210,630,South,Cochin,Returning,UPI
+ORD00550,2024-08-31,Laptop,Electronics,1,55000,55000,South,Cochin,Returning,UPI
+ORD00741,2024-08-31,Smartphone,Electronics,2,24500,49000,East,Kolkata,New,Card
+ORD00031,2024-09-01,Smartphone,Electronics,3,24500,73500,South,Chennai,Returning,Cash
+ORD00067,2024-09-01,Stapler,Stationery,4,450,1800,West,Mumbai,Returning,UPI
+ORD00394,2024-09-02,Notebook,Stationery,10,150,1500,West,Pune,Returning,UPI
+ORD00541,2024-09-03,Pen Set,Stationery,8,300,2400,East,Guwahati,New,Online
+ORD00536,2024-09-04,Pen Set,Stationery,3,300,900,South,Cochin,New,UPI
+ORD00569,2024-09-04,Cap,Accessories,5,380,1900,East,Bhubaneswar,Returning,Online
+ORD00023,2024-09-05,Smartphone,Electronics,3,24500,73500,North,Ludhiana,New,Card
+ORD00430,2024-09-05,Dairy Pack,Grocery,6,120,720,North,Ludhiana,Returning,Card
+ORD00797,2024-09-05,Sweater,Clothing,4,1300,5200,East,Bhubaneswar,New,Card
+ORD00802,2024-09-05,Laptop,Electronics,2,55000,110000,South,Hyderabad,New,Card
+ORD00530,2024-09-06,Tea,Grocery,3,210,630,East,Guwahati,Returning,Card
+ORD00615,2024-09-06,Bluetooth Speaker,Electronics,2,2100,4200,North,Jaipur,Returning,UPI
+ORD00637,2024-09-06,Wallet,Accessories,2,650,1300,West,Mumbai,Returning,UPI
+ORD00712,2024-09-06,Bluetooth Speaker,Electronics,4,2100,8400,West,Ahmedabad,Returning,Online
+ORD00263,2024-09-07,Tablet,Electronics,3,18000,54000,South,Cochin,New,Card
+ORD00335,2024-09-07,Stapler,Stationery,4,450,1800,South,Cochin,New,UPI
+ORD00344,2024-09-07,Bluetooth Speaker,Electronics,4,2100,8400,South,Hyderabad,Returning,UPI
+ORD00308,2024-09-09,Jeans,Clothing,2,1500,3000,South,Cochin,New,Card
+ORD00576,2024-09-09,Cap,Accessories,3,380,1140,West,Mumbai,Returning,Card
+ORD00819,2024-09-09,Desk Organizer,Stationery,3,750,2250,South,Cochin,New,UPI
+ORD00115,2024-09-10,Cooking Oil,Grocery,2,160,320,West,Surat,Returning,UPI
+ORD00562,2024-09-10,Tablet,Electronics,3,18000,54000,East,Kolkata,Returning,UPI
+ORD00371,2024-09-11,Smartphone,Electronics,1,24500,24500,West,Ahmedabad,Returning,UPI
+ORD00392,2024-09-11,Notebook,Stationery,8,150,1200,North,Jaipur,Returning,Card
+ORD00109,2024-09-12,Smartphone,Electronics,1,24500,24500,West,Surat,Returning,UPI
+ORD00209,2024-09-12,Desk Organizer,Stationery,2,750,1500,East,Patna,Returning,Cash
+ORD00016,2024-09-13,Cooking Oil,Grocery,3,160,480,East,Patna,Returning,Online
+ORD00163,2024-09-13,Bluetooth Speaker,Electronics,2,2100,4200,North,Chandigarh,New,Card
+ORD00185,2024-09-14,Dress,Clothing,2,1800,3600,East,Guwahati,Returning,Card
+ORD00273,2024-09-14,Jeans,Clothing,1,1500,1500,North,Jaipur,Returning,UPI
+ORD00231,2024-09-15,Dress,Clothing,2,1800,3600,North,Jaipur,New,Card
+ORD00641,2024-09-15,Bluetooth Speaker,Electronics,5,2100,10500,South,Cochin,Returning,UPI
+ORD00787,2024-09-15,Backpack,Accessories,2,1200,2400,South,Cochin,Returning,Cash
+ORD00181,2024-09-16,Laptop,Electronics,1,55000,55000,West,Pune,New,UPI
+ORD00364,2024-09-16,Backpack,Accessories,2,1200,2400,North,Ludhiana,New,Online
+ORD00699,2024-09-16,Tea,Grocery,4,210,840,East,Kolkata,Returning,Online
+ORD00056,2024-09-18,Dairy Pack,Grocery,2,120,240,South,Hyderabad,Returning,Card
+ORD00568,2024-09-19,Dress,Clothing,1,1800,1800,West,Mumbai,Returning,Card
+ORD00105,2024-09-20,Jacket,Clothing,2,2200,4400,North,Ludhiana,New,Online
+ORD00435,2024-09-20,Smartwatch,Electronics,1,9500,9500,West,Surat,Returning,Online
+ORD00512,2024-09-21,Notebook,Stationery,2,150,300,East,Guwahati,New,UPI
+ORD00540,2024-09-21,Cooking Oil,Grocery,1,160,160,South,Hyderabad,Returning,Online
+ORD00563,2024-09-21,Bluetooth Speaker,Electronics,5,2100,10500,West,Ahmedabad,New,UPI
+ORD00571,2024-09-21,Spices,Grocery,3,95,285,East,Patna,Returning,Card
+ORD00217,2024-09-22,Pen Set,Stationery,2,300,600,South,Cochin,Returning,Online
+ORD00353,2024-09-22,Rice,Grocery,2,140,280,North,Jaipur,Returning,Cash
+ORD00633,2024-09-22,Sweater,Clothing,1,1300,1300,West,Mumbai,Returning,Online
+ORD00369,2024-09-24,Bluetooth Speaker,Electronics,3,2100,6300,South,Bangalore,Returning,Cash
+ORD00467,2024-09-24,Smartphone,Electronics,2,24500,49000,North,Chandigarh,New,Cash
+ORD00175,2024-09-25,Jeans,Clothing,2,1500,3000,North,Delhi,New,Card
+ORD00276,2024-09-25,Sweater,Clothing,4,1300,5200,South,Cochin,New,Card
+ORD00685,2024-09-25,Laptop,Electronics,2,55000,110000,North,Delhi,Returning,Card
+ORD00698,2024-09-25,Laptop,Electronics,1,55000,55000,West,Ahmedabad,Returning,Online
+ORD00700,2024-09-25,Dairy Pack,Grocery,6,120,720,North,Jaipur,New,Online
+ORD00261,2024-09-26,Spices,Grocery,1,95,95,West,Pune,Returning,UPI
+ORD00402,2024-09-26,Rice,Grocery,1,140,140,East,Kolkata,New,UPI
+ORD00687,2024-09-26,Dress,Clothing,2,1800,3600,North,Ludhiana,New,UPI
+ORD00014,2024-09-27,Highlighters,Stationery,4,90,360,South,Chennai,New,UPI
+ORD00037,2024-09-27,Dairy Pack,Grocery,6,120,720,South,Hyderabad,Returning,Online
+ORD00626,2024-09-27,Sweater,Clothing,3,1300,3900,North,Ludhiana,Returning,Cash
+ORD00686,2024-09-27,Dress,Clothing,3,1800,5400,South,Chennai,New,UPI
+ORD00208,2024-09-28,Jacket,Clothing,1,2200,2200,South,Hyderabad,New,Cash
+ORD00291,2024-09-28,Backpack,Accessories,1,1200,1200,West,Mumbai,Returning,Card
+ORD00019,2024-09-29,Spices,Grocery,1,95,95,East,Kolkata,New,UPI
+ORD00235,2024-09-29,Dairy Pack,Grocery,5,120,600,East,Bhubaneswar,Returning,UPI
+ORD00341,2024-09-29,Laptop,Electronics,2,55000,110000,West,Pune,Returning,UPI
+ORD00714,2024-09-29,Sweater,Clothing,3,1300,3900,South,Chennai,New,UPI
+ORD00720,2024-09-29,Stapler,Stationery,4,450,1800,South,Chennai,Returning,UPI
+ORD00457,2024-09-30,Belt,Accessories,1,480,480,West,Surat,Returning,Card
+ORD00518,2024-09-30,Sweater,Clothing,1,1300,1300,West,Surat,New,Card
+ORD00584,2024-09-30,Smartwatch,Electronics,3,9500,28500,North,Jaipur,Returning,UPI
+ORD00709,2024-09-30,Sunglasses,Accessories,3,950,2850,West,Ahmedabad,Returning,UPI
+ORD00807,2024-09-30,Sunglasses,Accessories,1,950,950,North,Jaipur,New,UPI
+ORD00132,2024-10-01,Belt,Accessories,3,480,1440,South,Hyderabad,New,Card
+ORD00365,2024-10-01,Dress,Clothing,3,1800,5400,East,Guwahati,New,Card
+ORD00366,2024-10-01,Headphones,Electronics,2,3200,6400,South,Chennai,Returning,Card
+ORD00068,2024-10-02,Desk Organizer,Stationery,4,750,3000,North,Chandigarh,Returning,Online
+ORD00531,2024-10-02,Tablet,Electronics,1,18000,18000,North,Delhi,Returning,Online
+ORD00649,2024-10-02,Rice,Grocery,2,140,280,East,Bhubaneswar,Returning,Cash
+ORD00142,2024-10-03,Stapler,Stationery,2,450,900,South,Chennai,New,Online
+ORD00417,2024-10-03,Spices,Grocery,6,95,570,East,Guwahati,Returning,UPI
+ORD00756,2024-10-03,Sweater,Clothing,1,1300,1300,North,Chandigarh,New,UPI
+ORD00288,2024-10-04,Jacket,Clothing,1,2200,2200,West,Pune,New,UPI
+ORD00401,2024-10-04,Cap,Accessories,4,380,1520,East,Patna,Returning,Cash
+ORD00138,2024-10-05,Cooking Oil,Grocery,3,160,480,East,Patna,Returning,Cash
+ORD00716,2024-10-05,Dress,Clothing,2,1800,3600,North,Chandigarh,Returning,Card
+ORD00203,2024-10-06,Bluetooth Speaker,Electronics,2,2100,4200,East,Guwahati,New,UPI
+ORD00314,2024-10-06,Smartwatch,Electronics,3,9500,28500,East,Bhubaneswar,New,UPI
+ORD00521,2024-10-06,Rice,Grocery,4,140,560,West,Surat,New,Card
+ORD00062,2024-10-07,Stapler,Stationery,4,450,1800,South,Hyderabad,Returning,Online
+ORD00593,2024-10-07,Smartwatch,Electronics,2,9500,19000,North,Delhi,New,Online
+ORD00596,2024-10-07,Sunglasses,Accessories,2,950,1900,North,Chandigarh,Returning,Online
+ORD00086,2024-10-08,Dairy Pack,Grocery,4,120,480,South,Hyderabad,Returning,UPI
+ORD00104,2024-10-08,Desk Organizer,Stationery,4,750,3000,North,Chandigarh,Returning,Card
+ORD00559,2024-10-08,Cooking Oil,Grocery,3,160,480,North,Jaipur,New,UPI
+ORD00684,2024-10-08,Tea,Grocery,4,210,840,North,Ludhiana,Returning,UPI
+ORD00042,2024-10-09,Bluetooth Speaker,Electronics,5,2100,10500,North,Jaipur,Returning,UPI
+ORD00108,2024-10-09,Bluetooth Speaker,Electronics,1,2100,2100,West,Pune,Returning,Card
+ORD00216,2024-10-09,Backpack,Accessories,1,1200,1200,South,Cochin,Returning,UPI
+ORD00502,2024-10-09,Highlighters,Stationery,3,90,270,North,Chandigarh,Returning,Online
+ORD00533,2024-10-09,Dairy Pack,Grocery,1,120,120,North,Chandigarh,Returning,Card
+ORD00374,2024-10-10,Sweater,Clothing,1,1300,1300,North,Jaipur,New,Online
+ORD00491,2024-10-10,Cap,Accessories,1,380,380,West,Pune,Returning,Cash
+ORD00769,2024-10-10,Rice,Grocery,3,140,420,South,Hyderabad,New,Card
+ORD00083,2024-10-11,Headphones,Electronics,3,3200,9600,West,Ahmedabad,New,UPI
+ORD00152,2024-10-11,Rice,Grocery,2,140,280,North,Chandigarh,New,UPI
+ORD00725,2024-10-11,Sweater,Clothing,2,1300,2600,West,Pune,Returning,UPI
+ORD00278,2024-10-12,Spices,Grocery,4,95,380,South,Cochin,Returning,UPI
+ORD00307,2024-10-13,Backpack,Accessories,3,1200,3600,East,Bhubaneswar,New,UPI
+ORD00325,2024-10-13,Jeans,Clothing,2,1500,3000,East,Patna,Returning,UPI
+ORD00617,2024-10-13,Jeans,Clothing,2,1500,3000,West,Ahmedabad,Returning,UPI
+ORD00705,2024-10-13,Sunglasses,Accessories,3,950,2850,West,Pune,New,Cash
+ORD00510,2024-10-14,Jacket,Clothing,2,2200,4400,South,Hyderabad,New,Online
+ORD00654,2024-10-14,Stapler,Stationery,4,450,1800,West,Mumbai,New,UPI
+ORD00806,2024-10-14,Headphones,Electronics,2,3200,6400,South,Bangalore,New,Card
+ORD00264,2024-10-15,Highlighters,Stationery,4,90,360,North,Delhi,Returning,UPI
+ORD00422,2024-10-15,Rice,Grocery,3,140,420,East,Bhubaneswar,New,Card
+ORD00734,2024-10-15,Desk Organizer,Stationery,3,750,2250,East,Bhubaneswar,New,UPI
+ORD00121,2024-10-16,Headphones,Electronics,4,3200,12800,East,Bhubaneswar,New,Cash
+ORD00140,2024-10-16,Dress,Clothing,1,1800,1800,South,Chennai,New,Card
+ORD00296,2024-10-16,Wallet,Accessories,3,650,1950,North,Delhi,Returning,Card
+ORD00158,2024-10-17,Cooking Oil,Grocery,3,160,480,South,Hyderabad,New,Card
+ORD00539,2024-10-18,Dairy Pack,Grocery,5,120,600,East,Bhubaneswar,Returning,Card
+ORD00375,2024-10-19,Laptop,Electronics,1,55000,55000,West,Surat,Returning,Card
+ORD00425,2024-10-19,Rice,Grocery,5,140,700,South,Cochin,Returning,UPI
+ORD00440,2024-10-19,Tea,Grocery,2,210,420,East,Kolkata,New,Card
+ORD00636,2024-10-19,Stapler,Stationery,1,450,450,East,Patna,New,UPI
+ORD00642,2024-10-19,Headphones,Electronics,4,3200,12800,North,Chandigarh,New,Card
+ORD00696,2024-10-19,Smartphone,Electronics,1,24500,24500,South,Hyderabad,Returning,UPI
+ORD00790,2024-10-19,Rice,Grocery,4,140,560,East,Kolkata,Returning,Card
+ORD00257,2024-10-20,Highlighters,Stationery,6,90,540,East,Bhubaneswar,Returning,Card
+ORD00262,2024-10-20,Jacket,Clothing,1,2200,2200,West,Mumbai,Returning,Cash
+ORD00424,2024-10-20,Sweater,Clothing,4,1300,5200,South,Cochin,Returning,UPI
+ORD00482,2024-10-20,Sweater,Clothing,4,1300,5200,South,Cochin,Returning,Cash
+ORD00706,2024-10-20,Headphones,Electronics,3,3200,9600,North,Ludhiana,New,Online
+ORD00733,2024-10-20,Jacket,Clothing,2,2200,4400,East,Kolkata,Returning,UPI
+ORD00809,2024-10-20,Bluetooth Speaker,Electronics,3,2100,6300,South,Hyderabad,Returning,Card
+ORD00076,2024-10-21,Spices,Grocery,3,95,285,North,Ludhiana,New,Cash
+ORD00125,2024-10-21,Cooking Oil,Grocery,3,160,480,East,Guwahati,New,Card
+ORD00164,2024-10-21,Rice,Grocery,3,140,420,East,Guwahati,New,Online
+ORD00332,2024-10-21,Bluetooth Speaker,Electronics,2,2100,4200,North,Jaipur,Returning,Card
+ORD00755,2024-10-21,Highlighters,Stationery,4,90,360,North,Ludhiana,New,Card
+ORD00051,2024-10-22,Headphones,Electronics,4,3200,12800,West,Surat,Returning,UPI
+ORD00101,2024-10-22,Spices,Grocery,3,95,285,East,Kolkata,Returning,UPI
+ORD00237,2024-10-22,Backpack,Accessories,3,1200,3600,West,Surat,New,UPI
+ORD00784,2024-10-22,Headphones,Electronics,2,3200,6400,West,Pune,Returning,UPI
+ORD00320,2024-10-24,Smartphone,Electronics,3,24500,73500,West,Ahmedabad,New,UPI
+ORD00317,2024-10-25,Sweater,Clothing,4,1300,5200,East,Guwahati,New,Online
+ORD00451,2024-10-26,Tea,Grocery,3,210,630,East,Guwahati,Returning,Card
+ORD00136,2024-10-27,Laptop,Electronics,2,55000,110000,West,Pune,New,Card
+ORD00088,2024-10-28,Dairy Pack,Grocery,3,120,360,East,Patna,New,UPI
+ORD00143,2024-10-28,Smartphone,Electronics,1,24500,24500,East,Kolkata,New,Card
+ORD00166,2024-10-28,Tea,Grocery,4,210,840,West,Mumbai,New,Cash
+ORD00679,2024-10-28,Stapler,Stationery,2,450,900,West,Mumbai,Returning,UPI
+ORD00001,2024-10-29,Headphones,Electronics,1,3200,3200,North,Jaipur,New,UPI
+ORD00275,2024-10-29,Cap,Accessories,5,380,1900,East,Patna,New,Card
+ORD00737,2024-10-29,Jacket,Clothing,1,2200,2200,South,Hyderabad,New,Cash
+ORD00786,2024-10-29,Cooking Oil,Grocery,2,160,320,East,Patna,New,Card
+ORD00070,2024-10-30,Cooking Oil,Grocery,4,160,640,West,Pune,Returning,UPI
+ORD00708,2024-10-30,Smartphone,Electronics,3,24500,73500,North,Delhi,New,Cash
+ORD00311,2024-10-31,Smartwatch,Electronics,3,9500,28500,East,Bhubaneswar,New,Card
+ORD00427,2024-10-31,Smartphone,Electronics,1,24500,24500,South,Cochin,New,UPI
+ORD00702,2024-10-31,Dress,Clothing,3,1800,5400,North,Delhi,New,Online
+ORD00766,2024-10-31,Cap,Accessories,4,380,1520,West,Mumbai,Returning,Cash
+ORD00193,2024-11-01,Bluetooth Speaker,Electronics,4,2100,8400,North,Chandigarh,New,UPI
+ORD00718,2024-11-02,Smartphone,Electronics,1,24500,24500,West,Surat,New,Online
+ORD00446,2024-11-03,Jacket,Clothing,1,2200,2200,East,Patna,New,UPI
+ORD00560,2024-11-03,Bluetooth Speaker,Electronics,4,2100,8400,North,Delhi,Returning,UPI
+ORD00252,2024-11-04,Bluetooth Speaker,Electronics,5,2100,10500,West,Ahmedabad,Returning,Cash
+ORD00494,2024-11-04,Headphones,Electronics,4,3200,12800,South,Hyderabad,Returning,Cash
+ORD00207,2024-11-05,Bluetooth Speaker,Electronics,1,2100,2100,South,Hyderabad,New,Online
+ORD00484,2024-11-05,Smartwatch,Electronics,1,9500,9500,North,Delhi,Returning,Cash
+ORD00729,2024-11-05,Cooking Oil,Grocery,4,160,640,South,Cochin,New,Card
+ORD00663,2024-11-06,Laptop,Electronics,2,55000,110000,South,Chennai,Returning,UPI
+ORD00442,2024-11-07,Jeans,Clothing,2,1500,3000,North,Jaipur,Returning,Cash
+ORD00631,2024-11-07,Jacket,Clothing,2,2200,4400,East,Bhubaneswar,New,UPI
+ORD00811,2024-11-07,Sweater,Clothing,1,1300,1300,North,Jaipur,New,Cash
+ORD00183,2024-11-08,Notebook,Stationery,9,150,1350,South,Cochin,New,UPI
+ORD00210,2024-11-09,Notebook,Stationery,5,150,750,West,Ahmedabad,Returning,UPI
+ORD00770,2024-11-09,Dairy Pack,Grocery,6,120,720,South,Chennai,New,UPI
+ORD00194,2024-11-10,Cap,Accessories,1,380,380,North,Jaipur,Returning,Card
+ORD00259,2024-11-10,Sunglasses,Accessories,2,950,1900,West,Mumbai,Returning,Online
+ORD00456,2024-11-10,Jeans,Clothing,1,1500,1500,South,Cochin,Returning,UPI
+ORD00226,2024-11-11,Laptop,Electronics,2,55000,110000,North,Jaipur,New,Card
+ORD00290,2024-11-11,Tablet,Electronics,3,18000,54000,South,Cochin,New,UPI
+ORD00330,2024-11-12,Dress,Clothing,2,1800,3600,East,Guwahati,Returning,Card
+ORD00774,2024-11-12,Notebook,Stationery,3,150,450,East,Patna,New,Online
+ORD00804,2024-11-12,Jacket,Clothing,1,2200,2200,West,Mumbai,New,Card
+ORD00044,2024-11-13,T-Shirt,Clothing,4,550,2200,South,Hyderabad,Returning,Online
+ORD00620,2024-11-13,Stapler,Stationery,3,450,1350,East,Guwahati,Returning,Online
+ORD00680,2024-11-13,Sweater,Clothing,3,1300,3900,West,Mumbai,Returning,Cash
+ORD00106,2024-11-14,Cap,Accessories,3,380,1140,North,Chandigarh,New,Cash
+ORD00463,2024-11-15,Smartphone,Electronics,3,24500,73500,East,Guwahati,Returning,Card
+ORD00548,2024-11-15,Stapler,Stationery,2,450,900,South,Bangalore,Returning,UPI
+ORD00728,2024-11-15,Smartwatch,Electronics,2,9500,19000,North,Chandigarh,Returning,UPI
+ORD00735,2024-11-15,Cooking Oil,Grocery,3,160,480,East,Patna,Returning,UPI
+ORD00507,2024-11-16,Pen Set,Stationery,1,300,300,East,Kolkata,New,Card
+ORD00791,2024-11-16,Highlighters,Stationery,3,90,270,North,Jaipur,Returning,Card
+ORD00773,2024-11-17,Laptop,Electronics,1,55000,55000,West,Mumbai,Returning,UPI
+ORD00800,2024-11-17,Smartphone,Electronics,3,24500,73500,North,Jaipur,Returning,Online
+ORD00022,2024-11-19,Smartphone,Electronics,3,24500,73500,South,Bangalore,Returning,Cash
+ORD00198,2024-11-19,Jacket,Clothing,2,2200,4400,North,Jaipur,Returning,UPI
+ORD00532,2024-11-19,Bluetooth Speaker,Electronics,5,2100,10500,South,Chennai,Returning,Online
+ORD00007,2024-11-21,Notebook,Stationery,9,150,1350,South,Bangalore,Returning,Card
+ORD00134,2024-11-21,Dairy Pack,Grocery,1,120,120,South,Hyderabad,Returning,Card
+ORD00170,2024-11-21,Dress,Clothing,3,1800,5400,West,Surat,Returning,Online
+ORD00448,2024-11-22,T-Shirt,Clothing,5,550,2750,West,Pune,New,UPI
+ORD00329,2024-11-23,Highlighters,Stationery,5,90,450,East,Kolkata,New,Online
+ORD00625,2024-11-23,Pen Set,Stationery,8,300,2400,North,Chandigarh,Returning,UPI
+ORD00690,2024-11-23,Jacket,Clothing,1,2200,2200,West,Ahmedabad,Returning,UPI
+ORD00749,2024-11-23,Wallet,Accessories,1,650,650,South,Hyderabad,New,UPI
+ORD00015,2024-11-24,Backpack,Accessories,2,1200,2400,East,Kolkata,Returning,UPI
+ORD00222,2024-11-24,Highlighters,Stationery,3,90,270,South,Chennai,Returning,UPI
+ORD00287,2024-11-24,Tea,Grocery,6,210,1260,South,Hyderabad,Returning,UPI
+ORD00356,2024-11-24,Wallet,Accessories,2,650,1300,East,Guwahati,Returning,UPI
+ORD00470,2024-11-25,Smartphone,Electronics,2,24500,49000,West,Mumbai,Returning,Cash
+ORD00761,2024-11-25,Bluetooth Speaker,Electronics,5,2100,10500,North,Jaipur,Returning,Cash
+ORD00008,2024-11-27,Tea,Grocery,6,210,1260,East,Patna,Returning,UPI
+ORD00283,2024-11-28,Spices,Grocery,5,95,475,South,Hyderabad,Returning,Card
+ORD00250,2024-11-29,Jeans,Clothing,1,1500,1500,West,Ahmedabad,New,UPI
+ORD00268,2024-11-30,Sweater,Clothing,2,1300,2600,West,Surat,New,Online
+ORD00338,2024-11-30,T-Shirt,Clothing,1,550,550,East,Guwahati,Returning,Online
+ORD00483,2024-11-30,Smartwatch,Electronics,3,9500,28500,West,Surat,New,Online
+ORD00639,2024-11-30,Highlighters,Stationery,2,90,180,East,Guwahati,Returning,Cash
+ORD00352,2024-12-01,Bluetooth Speaker,Electronics,4,2100,8400,South,Hyderabad,Returning,UPI
+ORD00594,2024-12-01,Smartwatch,Electronics,1,9500,9500,North,Delhi,New,UPI
+ORD00660,2024-12-01,Dress,Clothing,1,1800,1800,East,Patna,New,Online
+ORD00486,2024-12-02,Cooking Oil,Grocery,4,160,640,North,Ludhiana,Returning,UPI
+ORD00623,2024-12-02,Wallet,Accessories,4,650,2600,South,Chennai,Returning,Cash
+ORD00657,2024-12-02,Backpack,Accessories,2,1200,2400,East,Bhubaneswar,New,Card
+ORD00748,2024-12-02,Backpack,Accessories,2,1200,2400,South,Chennai,New,UPI
+ORD00145,2024-12-03,Jacket,Clothing,1,2200,2200,West,Mumbai,Returning,Card
+ORD00006,2024-12-04,Cap,Accessories,1,380,380,North,Ludhiana,Returning,UPI
+ORD00546,2024-12-04,Laptop,Electronics,1,55000,55000,South,Cochin,Returning,UPI
+ORD00351,2024-12-06,Sunglasses,Accessories,2,950,1900,South,Chennai,Returning,Card
+ORD00368,2024-12-07,Smartwatch,Electronics,2,9500,19000,South,Chennai,Returning,UPI
+ORD00681,2024-12-07,Laptop,Electronics,1,55000,55000,South,Chennai,Returning,Cash
+ORD00469,2024-12-08,Smartphone,Electronics,3,24500,73500,West,Mumbai,Returning,Online
+ORD00537,2024-12-08,Cooking Oil,Grocery,1,160,160,East,Patna,New,Card
+ORD00103,2024-12-09,Belt,Accessories,3,480,1440,West,Mumbai,Returning,Card
+ORD00645,2024-12-09,Smartwatch,Electronics,1,9500,9500,North,Ludhiana,Returning,UPI
+ORD00666,2024-12-09,Smartwatch,Electronics,1,9500,9500,South,Chennai,Returning,Online
+ORD00588,2024-12-10,Dress,Clothing,2,1800,3600,South,Bangalore,Returning,Card
+ORD00682,2024-12-10,Notebook,Stationery,4,150,600,East,Kolkata,New,Online
+ORD00032,2024-12-11,Tablet,Electronics,1,18000,18000,South,Chennai,Returning,Cash
+ORD00133,2024-12-11,Jacket,Clothing,1,2200,2200,North,Chandigarh,Returning,Online
+ORD00497,2024-12-11,Jacket,Clothing,2,2200,4400,South,Chennai,Returning,UPI
+ORD00500,2024-12-11,Dairy Pack,Grocery,5,120,600,East,Kolkata,New,UPI
+ORD00458,2024-12-12,Notebook,Stationery,2,150,300,South,Hyderabad,Returning,UPI
+ORD00575,2024-12-12,Stapler,Stationery,1,450,450,South,Hyderabad,New,Cash
+ORD00812,2024-12-12,Jeans,Clothing,2,1500,3000,South,Hyderabad,New,Cash
+ORD00069,2024-12-13,Tea,Grocery,6,210,1260,South,Cochin,Returning,Card
+ORD00551,2024-12-13,Stapler,Stationery,1,450,450,North,Delhi,New,UPI
+ORD00587,2024-12-13,Stapler,Stationery,3,450,1350,East,Bhubaneswar,New,Card
+ORD00242,2024-12-14,Dairy Pack,Grocery,6,120,720,South,Hyderabad,Returning,UPI
+ORD00441,2024-12-15,Wallet,Accessories,1,650,650,South,Bangalore,New,Card
+ORD00009,2024-12-16,Wallet,Accessories,2,650,1300,North,Jaipur,New,Card
+ORD00732,2024-12-16,Notebook,Stationery,3,150,450,East,Kolkata,New,UPI
+ORD00052,2024-12-17,Bluetooth Speaker,Electronics,5,2100,10500,South,Cochin,New,Online
+ORD00146,2024-12-17,Notebook,Stationery,8,150,1200,East,Kolkata,Returning,UPI
+ORD00468,2024-12-18,Cooking Oil,Grocery,2,160,320,South,Hyderabad,New,UPI
+ORD00613,2024-12-18,Sweater,Clothing,4,1300,5200,East,Patna,New,Cash
+ORD00667,2024-12-18,Notebook,Stationery,9,150,1350,South,Bangalore,Returning,Online
+ORD00499,2024-12-19,Laptop,Electronics,1,55000,55000,North,Ludhiana,Returning,Cash
+ORD00671,2024-12-19,Desk Organizer,Stationery,1,750,750,East,Bhubaneswar,Returning,Card
+ORD00182,2024-12-20,Cap,Accessories,2,380,760,North,Jaipur,Returning,Cash
+ORD00493,2024-12-20,Cap,Accessories,5,380,1900,West,Ahmedabad,Returning,Card
+ORD00501,2024-12-20,Stapler,Stationery,3,450,1350,South,Cochin,New,UPI
+ORD00798,2024-12-20,Dress,Clothing,3,1800,5400,North,Ludhiana,Returning,Card
+ORD00354,2024-12-21,Bluetooth Speaker,Electronics,4,2100,8400,West,Ahmedabad,Returning,Online
+ORD00406,2024-12-21,Highlighters,Stationery,5,90,450,South,Cochin,Returning,Cash
+ORD00650,2024-12-21,Tablet,Electronics,1,18000,18000,South,Hyderabad,Returning,UPI
+ORD00190,2024-12-22,Sunglasses,Accessories,2,950,1900,East,Patna,New,Card
+ORD00282,2024-12-22,Laptop,Electronics,1,55000,55000,North,Delhi,Returning,UPI
+ORD00294,2024-12-22,Smartphone,Electronics,1,24500,24500,East,Bhubaneswar,Returning,UPI
+ORD00651,2024-12-22,Dress,Clothing,1,1800,1800,North,Delhi,New,Cash
+ORD00672,2024-12-22,Cooking Oil,Grocery,5,160,800,South,Chennai,Returning,Cash
+ORD00759,2024-12-22,Jeans,Clothing,2,1500,3000,East,Kolkata,Returning,UPI
+ORD00003,2024-12-23,Tablet,Electronics,1,18000,18000,West,Ahmedabad,Returning,Cash
+ORD00099,2024-12-24,Headphones,Electronics,3,3200,9600,North,Ludhiana,New,UPI
+ORD00381,2024-12-24,Pen Set,Stationery,7,300,2100,West,Ahmedabad,New,Online
+ORD00383,2024-12-24,Jeans,Clothing,2,1500,3000,North,Jaipur,New,Online
+ORD00592,2024-12-24,Jeans,Clothing,2,1500,3000,West,Mumbai,New,Card
+ORD00343,2024-12-25,Smartwatch,Electronics,1,9500,9500,North,Delhi,Returning,Online
+ORD00437,2024-12-26,Laptop,Electronics,2,55000,110000,South,Chennai,New,UPI
+ORD00565,2024-12-26,Headphones,Electronics,1,3200,3200,East,Guwahati,New,Card
+ORD00065,2024-12-27,Backpack,Accessories,1,1200,1200,East,Patna,New,Card
+ORD00240,2024-12-27,Belt,Accessories,1,480,480,West,Surat,Returning,UPI
+ORD00674,2024-12-27,Headphones,Electronics,1,3200,3200,West,Pune,Returning,Cash
+ORD00771,2024-12-27,Rice,Grocery,1,140,140,West,Surat,New,Cash
+ORD00089,2024-12-28,Wallet,Accessories,1,650,650,East,Bhubaneswar,New,Cash
+ORD00410,2024-12-28,Laptop,Electronics,1,55000,55000,East,Bhubaneswar,Returning,Cash
+ORD00340,2024-12-29,Spices,Grocery,3,95,285,North,Jaipur,Returning,UPI
+ORD00496,2024-12-29,Bluetooth Speaker,Electronics,2,2100,4200,South,Hyderabad,Returning,Online
+ORD00724,2024-12-30,Wallet,Accessories,3,650,1950,East,Guwahati,Returning,Card
+ORD00174,2024-12-31,Cooking Oil,Grocery,3,160,480,South,Bangalore,Returning,UPI
+ORD00233,2024-12-31,Laptop,Electronics,1,55000,55000,East,Guwahati,Returning,Cash
+ORD00303,2024-12-31,Sweater,Clothing,2,1300,2600,South,Chennai,Returning,Card

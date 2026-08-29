@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>Capabilities - The Next Layer of Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #fafafa;
+      --muted: #a7a6a6;
+      --nav: #b6b5b5;
+      --pill: #ffffff;
+      --pill-ink: #050505;
+      --u: calc(100vh / 1058);
+      --uw: calc(100vw / 1487);
+      --h: clamp(var(--u), calc(var(--u) * .65 + var(--uw) * .35), calc(var(--u) * 1.16));
+      --ease: cubic-bezier(.22, 1, .36, 1);
+    }
+
+    @supports (height: 100dvh) {
+      :root {
+        --u: calc(100dvh / 1058);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: #050505;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100%;
+      margin: 0;
+      background: #050505;
+      color: var(--ink);
+      font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: geometricPrecision;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      overflow: hidden;
+      background: #050505;
+    }
+
+    .plate {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .plate-video {
+      position: absolute;
+      left: 50%;
+      top: calc(1 * var(--u));
+      width: calc(1492 * var(--u));
+      height: calc(1054 * var(--u));
+      transform: translateX(calc(-50% - calc(.5 * var(--u))));
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .plate::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, #050505 0%, rgba(5, 5, 5, .93) 18%, rgba(5, 5, 5, .68) 52%, rgba(5, 5, 5, .92) 100%),
+        linear-gradient(to bottom, rgba(5, 5, 5, .90) 0%, rgba(5, 5, 5, .42) 28%, rgba(5, 5, 5, .88) 78%, #050505 100%);
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(102 * var(--u));
+      padding: calc(27 * var(--u)) calc(75 * var(--u));
+      background: linear-gradient(to bottom, rgba(5, 5, 5, .86), rgba(5, 5, 5, 0));
+    }
+
+    .links {
+      display: flex;
+      align-items: center;
+      gap: calc(25 * var(--u));
+      color: var(--nav);
+      font-size: calc(19 * var(--u));
+      font-weight: 400;
+    }
+
+    .links a:hover {
+      color: #ffffff;
+    }
+
+    .pill {
+      position: absolute;
+      right: calc(75.4 * var(--u));
+      top: calc(27 * var(--u));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: calc(175 * var(--u));
+      height: calc(49 * var(--u));
+      border-radius: 999px;
+      background: var(--pill);
+      color: var(--pill-ink);
+      font-size: calc(20.6 * var(--u));
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      width: min(calc(100% - calc(150 * var(--u))), calc(1040 * var(--h)));
+      margin-left: calc(75.5 * var(--u));
+      padding: calc(86 * var(--u)) 0 calc(120 * var(--u));
+    }
+
+    .eyebrow {
+      margin: 0 0 calc(22 * var(--h));
+      color: var(--muted);
+      font-size: calc(14 * var(--h));
+      font-weight: 700;
+      letter-spacing: .22em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: calc(820 * var(--h));
+      margin: 0;
+      color: var(--ink);
+      font-size: calc(68 * var(--h));
+      font-weight: 400;
+      letter-spacing: calc(-1.3 * var(--h));
+      line-height: 1.03;
+    }
+
+    .intro {
+      max-width: calc(690 * var(--h));
+      margin: calc(31 * var(--h)) 0 0;
+      color: var(--muted);
+      font-size: calc(21 * var(--h));
+      line-height: 1.48;
+    }
+
+    .section {
+      scroll-margin-top: calc(120 * var(--u));
+      margin-top: calc(92 * var(--h));
+      padding-top: calc(10 * var(--h));
+    }
+
+    .section h2 {
+      margin: 0 0 calc(26 * var(--h));
+      color: #ffffff;
+      font-size: calc(36 * var(--h));
+      font-weight: 400;
+      letter-spacing: calc(-.7 * var(--h));
+      line-height: 1.1;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: calc(30 * var(--h));
+    }
+
+    .item {
+      border-top: 1px solid rgba(255, 255, 255, .18);
+      padding-top: calc(20 * var(--h));
+    }
+
+    .item h3 {
+      margin: 0 0 calc(10 * var(--h));
+      color: #ffffff;
+      font-size: calc(18 * var(--h));
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .item p,
+    .contact-copy {
+      margin: 0;
+      color: rgba(250, 250, 250, .64);
+      font-size: calc(16.5 * var(--h));
+      line-height: 1.58;
+    }
+
+    .stack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: calc(10 * var(--h));
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .stack-list li {
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 999px;
+      padding: calc(8 * var(--h)) calc(14 * var(--h));
+      color: rgba(250, 250, 250, .78);
+      font-size: calc(15.5 * var(--h));
+      line-height: 1;
+      background: rgba(255, 255, 255, .035);
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: calc(28 * var(--h));
+      margin-top: calc(28 * var(--h));
+    }
+
+    .contact-row .pill {
+      position: static;
+      width: calc(178 * var(--h));
+      height: calc(50 * var(--h));
+      font-size: calc(20 * var(--h));
+    }
+
+    .mail {
+      color: #ffffff;
+      font-size: calc(18 * var(--h));
+      font-weight: 500;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+
+      .links,
+      .pill,
+      .eyebrow,
+      h1,
+      .intro,
+      .section {
+        opacity: 0;
+        animation: rise .9s var(--ease) both;
+      }
+
+      .pill {
+        animation-delay: .02s;
+      }
+
+      .eyebrow {
+        animation-delay: .06s;
+      }
+
+      h1 {
+        animation-delay: .12s;
+      }
+
+      .intro {
+        animation-delay: .18s;
+      }
+
+      .section:nth-of-type(1) {
+        animation-delay: .24s;
+      }
+
+      .section:nth-of-type(2) {
+        animation-delay: .30s;
+      }
+
+      .section:nth-of-type(3) {
+        animation-delay: .36s;
+      }
+
+      .section:nth-of-type(4) {
+        animation-delay: .42s;
+      }
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(calc(14 * var(--u)));
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-aspect-ratio: 11/10) {
+      :root {
+        --m: min(calc(100vw / 430), 1.34px);
+        --u: var(--m);
+        --h: var(--m);
+      }
+
+      .topbar {
+        justify-content: flex-start;
+        min-height: auto;
+        overflow-x: auto;
+        padding: max(calc(22 * var(--m)), env(safe-area-inset-top)) max(calc(22 * var(--m)), env(safe-area-inset-right)) calc(18 * var(--m)) max(calc(22 * var(--m)), env(safe-area-inset-left));
+      }
+
+      .links {
+        flex: 0 0 auto;
+        gap: calc(18 * var(--m));
+        font-size: max(calc(15 * var(--m)), 14px);
+        white-space: nowrap;
+      }
+
+      .topbar>.pill {
+        display: none;
+      }
+
+      .content {
+        width: auto;
+        margin: 0;
+        padding: calc(72 * var(--m)) max(calc(22 * var(--m)), env(safe-area-inset-right)) max(calc(44 * var(--m)), env(safe-area-inset-bottom)) max(calc(22 * var(--m)), env(safe-area-inset-left));
+      }
+
+      .eyebrow {
+        font-size: max(calc(12 * var(--m)), 11px);
+      }
+
+      h1 {
+        max-width: calc(360 * var(--m));
+        font-size: max(calc(45 * var(--m)), 36px);
+        letter-spacing: calc(-1.2 * var(--m));
+        line-height: 1;
+      }
+
+      .intro,
+      .item p,
+      .contact-copy {
+        font-size: max(calc(16 * var(--m)), 15px);
+      }
+
+      .section {
+        margin-top: calc(68 * var(--m));
+      }
+
+      .section h2 {
+        font-size: max(calc(31 * var(--m)), 27px);
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: calc(28 * var(--m));
+      }
+
+      .stack-list li {
+        font-size: max(calc(14.5 * var(--m)), 13px);
+        padding: calc(8 * var(--m)) calc(13 * var(--m));
+      }
+
+      .contact-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: calc(18 * var(--m));
+      }
+
+      .contact-row .pill {
+        width: calc(160 * var(--m));
+        height: calc(46 * var(--m));
+        min-height: 44px;
+        font-size: calc(18 * var(--m));
+      }
+
+      .mail {
+        font-size: max(calc(16 * var(--m)), 15px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <div class="plate">
+      <video class="plate-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source
+          src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260808_112712_da9d53df-6d27-4b12-bdf6-aa9dc2622bdf.mp4"
+          type="video/mp4">
+      </video>
+    </div>
+
+    <header class="topbar">
+      <nav class="links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="tech-stack.html">Tech Stack</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="pill" href="#contact">Get Started</a>
+    </header>
+
+    <main class="content">
+      <p class="eyebrow">Capabilities</p>
+      <h1>Systems, projects, and proof points for intelligent infrastructure.</h1>
+      <p class="intro">A focused view of the technology foundation, deployed work, delivery milestones, and contact path
+        behind the platform.</p>
+
+      <section class="section" id="tech-stack">
+        <h2>Tech Stack</h2>
+        <ul class="stack-list" aria-label="Technology stack">
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>FastAPI</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+          <li>Cloud Run</li>
+          <li>AI Agents</li>
+          <li>LLM Evaluation</li>
+          <li>Observability</li>
+        </ul>
+      </section>
+
+      <section class="section" id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="item">
+            <h3>AI Infrastructure Layer</h3>
+            <p>A unified control plane for building, shipping, and monitoring model-backed workflows.</p>
+          </article>
+          <article class="item">
+            <h3>Sales Intelligence Dashboard</h3>
+            <p>Operational dashboard for analyzing revenue movement, customer signals, and team performance.</p>
+          </article>
+          <article class="item">
+            <h3>Agent Workflow System</h3>
+            <p>Composable agent architecture with tool routing, state handling, evaluation loops, and deployment
+              readiness.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <h2>Achievements</h2>
+        <div class="grid">
+          <article class="item">
+            <h3>Production Focus</h3>
+            <p>Designed systems around reliability, clear ownership, measurable performance, and maintainable release
+              paths.</p>
+          </article>
+          <article class="item">
+            <h3>Full-Stack Delivery</h3>
+            <p>Built complete web experiences across frontend, backend, data, deployment, and user-facing polish.</p>
+          </article>
+          <article class="item">
+            <h3>AI Workflow Depth</h3>
+            <p>Connected agent patterns, model tools, evaluation methods, and monitoring practices into practical
+              products.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <h2>Contact</h2>
+        <p class="contact-copy">For collaborations, product builds, or AI infrastructure work, start a conversation and
+          share what you want to ship.</p>
+        <div class="contact-row">
+          <a class="pill" href="mailto:hello@example.com">Contact</a>
+          <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
+</div>
+</body>
+
+</html>

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050505">
+    <title>About - The Next Layer of Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --ink: #fafafa;
+        --muted: #a7a6a6;
+        --nav: #b6b5b5;
+        --pill: #ffffff;
+        --pill-ink: #050505;
+        --u: calc(100vh / 1058);
+        --uw: calc(100vw / 1487);
+        --h: clamp(var(--u), calc(var(--u) * .65 + var(--uw) * .35), calc(var(--u) * 1.16));
+        --ease: cubic-bezier(.22, 1, .36, 1);
+      }
+
+      @supports (height: 100dvh) {
+        :root { --u: calc(100dvh / 1058); }
+      }
+
+      * { box-sizing: border-box; }
+
+      html,
+      body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+        background: #050505;
+      }
+
+      body {
+        font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        color: var(--ink);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: geometricPrecision;
+      }
+
+      a { color: inherit; text-decoration: none; }
+
+      .page {
+        position: relative;
+        min-height: 100vh;
+        overflow: hidden;
+        background: #050505;
+      }
+
+      @supports (height: 100dvh) {
+        .page { min-height: 100dvh; }
+      }
+
+      .plate {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .plate-video {
+        position: absolute;
+        left: 50%;
+        top: calc(1 * var(--u));
+        width: calc(1492 * var(--u));
+        height: calc(1054 * var(--u));
+        transform: translateX(calc(-50% - calc(.5 * var(--u))));
+        object-fit: cover;
+        pointer-events: none;
+      }
+
+      .plate::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(to right, #050505 0%, rgba(5,5,5,.92) 18%, rgba(5,5,5,.58) 58%, rgba(5,5,5,.84) 100%),
+          linear-gradient(to bottom, rgba(5,5,5,.82) 0%, rgba(5,5,5,.28) 36%, rgba(5,5,5,.92) 100%);
+      }
+
+      .topbar {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: calc(102 * var(--u));
+        padding: calc(27 * var(--u)) calc(75 * var(--u));
+      }
+
+      .links {
+        display: flex;
+        align-items: center;
+        gap: calc(25 * var(--u));
+        color: var(--nav);
+        font-size: calc(19 * var(--u));
+        font-weight: 400;
+      }
+
+      .links a:hover { color: #ffffff; }
+
+      .pill {
+        position: absolute;
+        right: calc(75.4 * var(--u));
+        top: calc(27 * var(--u));
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: calc(175 * var(--u));
+        height: calc(49 * var(--u));
+        border-radius: 999px;
+        background: var(--pill);
+        color: var(--pill-ink);
+        font-size: calc(20.6 * var(--u));
+        font-weight: 500;
+        line-height: 1;
+      }
+
+      .content {
+        position: relative;
+        z-index: 1;
+        width: min(calc(100% - calc(150 * var(--u))), calc(920 * var(--h)));
+        margin-left: calc(75.5 * var(--u));
+        padding-top: calc(126 * var(--u));
+        padding-bottom: calc(90 * var(--u));
+      }
+
+      .eyebrow {
+        margin: 0 0 calc(22 * var(--h));
+        color: var(--muted);
+        font-size: calc(14 * var(--h));
+        font-weight: 700;
+        letter-spacing: .22em;
+        line-height: 1;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: calc(760 * var(--h));
+        margin: 0;
+        color: var(--ink);
+        font-size: calc(67 * var(--h));
+        font-weight: 400;
+        letter-spacing: calc(-1.2 * var(--h));
+        line-height: 1.04;
+      }
+
+      .intro {
+        max-width: calc(690 * var(--h));
+        margin: calc(34 * var(--h)) 0 0;
+        color: var(--muted);
+        font-size: calc(21 * var(--h));
+        font-weight: 400;
+        line-height: 1.48;
+      }
+
+      .copy {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: calc(36 * var(--h));
+        max-width: calc(900 * var(--h));
+        margin-top: calc(74 * var(--h));
+      }
+
+      .copy h2 {
+        margin: 0 0 calc(13 * var(--h));
+        color: #ffffff;
+        font-size: calc(18 * var(--h));
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .copy p {
+        margin: 0;
+        color: rgba(250,250,250,.62);
+        font-size: calc(16.5 * var(--h));
+        font-weight: 400;
+        line-height: 1.55;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .links,
+        .pill,
+        .eyebrow,
+        h1,
+        .intro,
+        .copy {
+          opacity: 0;
+          animation: rise .9s var(--ease) both;
+        }
+
+        .pill { animation-delay: .02s; }
+        .eyebrow { animation-delay: .06s; }
+        h1 { animation-delay: .12s; }
+        .intro { animation-delay: .18s; }
+        .copy { animation-delay: .26s; }
+      }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(calc(14 * var(--u))); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @media (max-aspect-ratio: 11/10) {
+        :root {
+          --m: min(calc(100vw / 430), 1.34px);
+          --u: var(--m);
+          --h: var(--m);
+        }
+
+        .plate-video { object-position: 45% center; }
+
+        .topbar {
+          justify-content: flex-start;
+          min-height: auto;
+          padding: max(calc(22 * var(--m)), env(safe-area-inset-top)) max(calc(22 * var(--m)), env(safe-area-inset-right)) 0 max(calc(22 * var(--m)), env(safe-area-inset-left));
+        }
+
+        .links {
+          gap: calc(18 * var(--m));
+          font-size: max(calc(15 * var(--m)), 14px);
+        }
+
+        .pill { display: none; }
+
+        .content {
+          width: auto;
+          margin: 0;
+          padding: calc(104 * var(--m)) max(calc(22 * var(--m)), env(safe-area-inset-right)) max(calc(34 * var(--m)), env(safe-area-inset-bottom)) max(calc(22 * var(--m)), env(safe-area-inset-left));
+        }
+
+        .eyebrow { font-size: max(calc(12 * var(--m)), 11px); }
+
+        h1 {
+          max-width: calc(360 * var(--m));
+          font-size: max(calc(47 * var(--m)), 36px);
+          letter-spacing: calc(-1.2 * var(--m));
+          line-height: 1;
+        }
+
+        .intro {
+          max-width: calc(360 * var(--m));
+          font-size: max(calc(17 * var(--m)), 15px);
+          line-height: 1.5;
+        }
+
+        .copy {
+          grid-template-columns: 1fr;
+          gap: calc(26 * var(--m));
+          margin-top: calc(52 * var(--m));
+        }
+
+        .copy h2 { font-size: max(calc(17 * var(--m)), 16px); }
+        .copy p { font-size: max(calc(15.5 * var(--m)), 14px); }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="plate">
+        <video class="plate-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260808_112712_da9d53df-6d27-4b12-bdf6-aa9dc2622bdf.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <header class="topbar">
+        <nav class="links" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="tech-stack.html">Tech Stack</a>
+          <a href="projects.html">Projects</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="pill" href="index.html#start">Get Started</a>
+      </header>
+
+      <main class="content">
+        <p class="eyebrow">About the platform</p>
+        <h1>Infrastructure for teams building the next intelligent systems.</h1>
+        <p class="intro">We provide the operational layer that helps product and engineering teams connect models, data, workflows, and deployment controls into one reliable AI foundation.</p>
+        <section class="copy" aria-label="About details">
+          <div>
+            <h2>Unified by design</h2>
+            <p>Bring orchestration, observability, evaluation, and release workflows into a single controlled environment.</p>
+          </div>
+          <div>
+            <h2>Built for shipping</h2>
+            <p>Move from prototype to production with clearer handoffs, safer iteration, and confidence in every deploy.</p>
+          </div>
+          <div>
+            <h2>Ready to scale</h2>
+            <p>Support growing teams with infrastructure patterns that stay stable as usage, models, and requirements evolve.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

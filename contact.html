@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#050505">
+    <title>Contact - The Next Layer of Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <style>
+      :root { --u: calc(100vh / 1058); } @supports (height: 100dvh) { :root { --u: calc(100dvh / 1058); } } * { box-sizing: border-box; } html { min-height: 100%; background: #050505; } body { margin: 0; min-height: 100%; background: #050505; color: #fafafa; font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; } a { color: inherit; text-decoration: none; }
+      .page { position: relative; min-height: 100vh; overflow: hidden; } .plate { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; } .plate-video { position: absolute; left: 50%; top: calc(1 * var(--u)); width: calc(1492 * var(--u)); height: calc(1054 * var(--u)); transform: translateX(calc(-50% - calc(.5 * var(--u)))); object-fit: cover; pointer-events: none; } .plate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to right, #050505 0%, rgba(5,5,5,.92) 24%, rgba(5,5,5,.62) 62%, rgba(5,5,5,.90) 100%), linear-gradient(to bottom, rgba(5,5,5,.88), rgba(5,5,5,.38) 38%, #050505 100%); }
+      .topbar { position: relative; z-index: 2; display: flex; justify-content: center; padding: 28px 72px; } .links { display: flex; gap: 25px; color: #b6b5b5; font-size: clamp(14px, 1.28vw, 19px); } .links a:hover, .links .active { color: #fff; }
+      main { position: relative; z-index: 1; width: min(900px, calc(100% - 44px)); margin: 0 0 0 clamp(22px, 5vw, 76px); padding: clamp(90px, 13vh, 150px) 0 90px; } .eyebrow { margin: 0 0 22px; color: #a7a6a6; font-size: 13px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; } h1 { max-width: 760px; margin: 0; font-size: clamp(42px, 5.1vw, 76px); font-weight: 400; letter-spacing: -.035em; line-height: 1.02; } .intro { max-width: 680px; margin: 30px 0 0; color: #a7a6a6; font-size: clamp(16px, 1.45vw, 21px); line-height: 1.5; }
+      .contact { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 52px; } .pill { display: inline-flex; align-items: center; justify-content: center; min-width: 132px; height: 50px; padding: 0 22px; border-radius: 999px; background: #fff; color: #050505; font-weight: 500; } .mail { color: #fff; font-size: 18px; font-weight: 500; }
+      @media (max-width: 720px) { .topbar { justify-content: flex-start; overflow-x: auto; padding: 22px; } .links { white-space: nowrap; } main { padding-top: 82px; } .contact { align-items: flex-start; flex-direction: column; } }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="plate"><video class="plate-video" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260808_112712_da9d53df-6d27-4b12-bdf6-aa9dc2622bdf.mp4" type="video/mp4"></video></div>
+      <header class="topbar"><nav class="links" aria-label="Primary"><a href="index.html">Home</a><a href="tech-stack.html">Tech Stack</a><a href="projects.html">Projects</a><a href="achievements.html">Achievements</a><a class="active" href="contact.html">Contact</a></nav></header>
+      <main>
+        <p class="eyebrow">Contact</p>
+        <h1>Let’s Connect &amp; Create Something Amazing.</h1>
+        <p class="intro">Interested in my work, a project collaboration, or an opportunity? Feel free to reach out. I’d be happy to connect and explore what we can build together.</p>
+        <div class="contact">
+          <a class="pill" href="mailto:selva1192023@gmail.com">Email</a>
+          <a class="pill" href="https://www.linkedin.com/in/selva-a-451562328/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="pill" href="https://github.com/selva1192023-droid" target="_blank" rel="noopener">GitHub</a>
+          <a class="mail" href="mailto:selva1192023@gmail.com">selva1192023@gmail.com</a>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+﻿Drop your photos here and name them 1.jpg, 2.jpg, 3.jpg ... (or .png / .webp / .jpeg). Each number matches a caption in the CONFIG.images list in script.js. Until you add photos, pretty placeholders show automatically.
